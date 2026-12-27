@@ -1,0 +1,743 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《醫戒》（杉田成卿譯，1849 年，千葉大學附屬圖書館亥鼻分館，國書 300055536） / Ikai — Hufeland on Medical Ethics in Sugita Seikei’s Japanese Translation (1849)</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300055536-ikai/releases/tag/v0.2.1</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「医戒」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055536">83221</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗為暫讀，□ 為未辨。逐欄本以〔 〕標小字，以｜隔小行。閱讀本保留原刻句圈、正文片假名與雙行注，省去一般旁訓。 ab represents one vertical column. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>醫戒</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/0"/>
+<pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/1"/>
+<pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/2"/>
+<ab xml:id="c003L01" type="label" n="L01">醫戒總目</ab>
+<ab xml:id="c003L02" type="label" n="L02">總括</ab>
+<ab xml:id="c003L03" type="label" n="L03">其一對病者之戒</ab>
+<ab xml:id="c003L04" type="label" n="L04">其二對世間之戒</ab>
+<ab xml:id="c003L05" type="label" n="L05">其三對同道之戒</ab>
+<pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/3"/>
+<ab xml:id="c004L01" type="label" n="L01">醫戒</ab>
+<ab xml:id="c004L02" type="label" n="L02">若狹　杉田信成卿　譯</ab>
+<ab xml:id="c004L03" type="label" n="L03">總括</ab>
+<ab xml:id="c004L04" type="column" n="L04">病メル者ヲ見テコレヲ救ハムト欲スル情意。是即醫</ab>
+<ab xml:id="c004L05" type="column" n="L05">術ノ由テ起ル所ナリ。今モ仍<hi rend="small">ホ</hi>醫宜ク此心ヲ以テ本ト</ab>
+<ab xml:id="c004L06" type="column" n="L06">スベシ。冀クハ醫術純正貴靈ニシテ。而シテ施ス者モ</ab>
+<ab xml:id="c004L07" type="column" n="L07">受クル者モ。コレニ因テ眞福ヲ得ムヿヲ。</ab>
+<ab xml:id="c004L08" type="column" n="L08">他ノ為ニ生レテ己<hi rend="small">レ</hi>ノ為ニセズ是即醫業ノ本體ナリ。</ab>
+<ab xml:id="c004L09" type="column" n="L09">故ニ安逸利益歡娛快樂ヲ捐テ。己<hi rend="small">レ</hi>ノ健全性命ヲモ顧</ab>
+<pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/4"/>
+<ab xml:id="c005R01" type="column" n="R01">ズ。更ニ名譽ヲサエモ擲テ。其最貴ノ目的ニ從事スベ</ab>
+<ab xml:id="c005R02" type="column" n="R02">シ。目的トハ何ゾ。他ノ性命健康ヲ救全スルノ一途ノ</ab>
+<ab xml:id="c005R03" type="column" n="R03">ミ。</ab>
+<ab xml:id="c005R04" type="column" n="R04">然レバ醫術ハ仁ヲ體スルノ貴術ニシテ。コレヲ行ハ</ab>
+<ab xml:id="c005R05" type="column" n="R05">ムニハ。其意ヲ誠ニシ。世ノ普ク貴ブ所ノ者<hi rend="small">按ニ安逸｜利益等ヲ</hi></ab>
+<ab xml:id="c005R06" type="column" n="R06"><hi rend="small">謂フ</hi>ヲ藐視スルヿヲ要ス。故ニ唯純正篤行ノ人ノミ以</ab>
+<ab xml:id="c005R07" type="column" n="R07">テ醫タルヿヲ得ベク。又唯若<hi rend="small">カクノゴト</hi>キ醫ノミ其業ニ於テ幸</ab>
+<ab xml:id="c005R08" type="column" n="R08">福ヲ見ルベキナリ。何トナレバ則唯若<hi rend="small">カクノゴト</hi>キ醫ノミ其胸</ab>
+<ab xml:id="c005R09" type="column" n="R09">中。其世ニ在ル所ノ目的ヲ知リ。自<hi rend="small">ミ</hi>遙ニ尋常苦樂ノ外</ab>
+<ab xml:id="c005R10" type="column" n="R10">ニ超絶スルヿヲ覺ユルヲ以テナリ。○其心ヲ純正ニ</ab>
+<ab xml:id="c005L01" type="column" n="L01">シ。其德ヲ世ニ行ヒ。務メテ博クコレヲ施スハ。是醫ノ</ab>
+<ab xml:id="c005L02" type="column" n="L02">世ニ在ル所ノ目的ナリ。嗚呼醫ノ業ヲ舍テヽ。何レノ</ab>
+<ab xml:id="c005L03" type="column" n="L03">處ニカ更ニコレヲ達シ易キノ地アラムヤ。何トナレ</ab>
+<ab xml:id="c005L04" type="column" n="L04">バ醫ノ業タル。此目的ヲ達スベキ機會極メテ多ク。又</ab>
+<ab xml:id="c005L05" type="column" n="L05">且コレヲ行ハザルヿヲ得ザレバナリ。但コレヲ達ス</ab>
+<ab xml:id="c005L06" type="column" n="L06">ルニハ。必盡<hi rend="small">ク</hi>私利ヲ捐テヽ。道ニ從フニ非ザレバ能ハ</ab>
+<ab xml:id="c005L07" type="column" n="L07">ザルノミ。○故ニ醫ノ業務タル。宜ク中心誠意ニ發シ</ab>
+<ab xml:id="c005L08" type="column" n="L08">テ。而シテ其行フ所。思フ所ト相協フヿヲ要スベシ。其</ab>
+<ab xml:id="c005L09" type="column" n="L09">宜ク行フベキ所ノ事ハ。樂テコレヲ行ヒ。表行中心ト</ab>
+<ab xml:id="c005L10" type="column" n="L10">一致スルヿヲ得テ。而シテ始メテ其幸福ヲ望ムベシ。</ab>
+<pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/5"/>
+<ab xml:id="c006R01" type="column" n="R01">○嗚呼庸醫或ハ名利ヲ以テ其勞ノ目的トナス者ア</ab>
+<ab xml:id="c006R02" type="column" n="R02">リ。是<hi rend="small">レ</hi>己<hi rend="small">レ</hi>ニ悖リ己<hi rend="small">レ</hi>ノ職ニ反スルナリ。然レバ身ヲ終フ</ab>
+<ab xml:id="c006R03" type="column" n="R03">ルマデ其願フ所ヲ得ズ。其勞ヲ酬ユルヿヲ得ズ。遂ニ</ab>
+<ab xml:id="c006R04" type="column" n="R04">其業ノ己<hi rend="small">レ</hi>ニ酬イザルヲ以テ。其業ヲ卑賤トスルニ至</ab>
+<ab xml:id="c006R05" type="column" n="R05">ル。嗚呼コレ自<hi rend="small">ミ</hi>其眞賞ヲ悟ラザルニ由ルノミ。</ab>
+<ab xml:id="c006R06" type="column" n="R06">以上數句ノ議論。能<hi rend="small">ク</hi>醫家脩身ノ學ヲ盡スニ足ル。但醫</ab>
+<ab xml:id="c006R07" type="column" n="R07">家別ニ脩身ノ學アルニ非ズ。唯其行<hi rend="small">ヒ</hi>聖賢行フ所ノ如</ab>
+<ab xml:id="c006R08" type="column" n="R08">キヲ得ルヲ以テ。醫ノ最良ノ行<hi rend="small">ヒ</hi>トス。而シテ其律トナ</ab>
+<ab xml:id="c006R09" type="column" n="R09">シテ醫ノ常ニ守ルベキ者次ノ如シ。凡<hi rend="small">ソ</hi>汝ノ術ヲ行フ</ab>
+<ab xml:id="c006R10" type="column" n="R10">ニ方テハ宜クコレヲ以テ汝ノ業ノ最大目的ヲ達ス</ab>
+<ab xml:id="c006L01" type="column" n="L01">ルヿヲ務ムベシ目的トハ何ゾ他ノ生命ヲ保全シ他</ab>
+<ab xml:id="c006L02" type="column" n="L02">ノ健康ヲ囬復シ他ノ痛苦ヲ緩解スル是ナリ。○此一</ab>
+<ab xml:id="c006L03" type="column" n="L03">律ハ是吾輩常ニ胸中ニ銘記スベキ所ニシテ。術ヲ施</ab>
+<ab xml:id="c006L04" type="column" n="L04">スニ方テ。假令<hi rend="small">ヒ</hi>險難ノ際ニ臨ムトモ。此律ニ從テ以テ</ab>
+<ab xml:id="c006L05" type="column" n="L05">大道ヲ失ハザルヿヲ得ベシ。○今此律ヲ以テ本トシ。</ab>
+<ab xml:id="c006L06" type="column" n="L06">次ニ醫家ノ警戒ヲ開列ス。其戒三<hi rend="small">ツ</hi>アリ即病者ニ對ス</ab>
+<ab xml:id="c006L07" type="column" n="L07">ル戒。世間ニ對スル戒。同道ニ對スル戒是ナリ。</ab>
+<pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/6"/>
+<ab xml:id="c007R01" type="label" n="R01">其一對病者之戒</ab>
+<ab xml:id="c007R02" type="column" n="R02">醫其術ヲ行フニ方テ。宜ク唯病者ヲ視ルベシ。切ニ其</ab>
+<ab xml:id="c007R03" type="column" n="R03">貧富大小ヲ顧ルヿナカレ。凡<hi rend="small">ソ</hi>痛苦最甚シク性命最危</ab>
+<ab xml:id="c007R04" type="column" n="R04">キ者。コレヲ第一等ノ病者トス。其他ハ醫ノ思フ所ニ</ab>
+<ab xml:id="c007R05" type="column" n="R05">任セテ可ナリ。世醫或ハ病者ノ勢位ト貧富トニ隨テ</ab>
+<ab xml:id="c007R06" type="column" n="R06">コレヲ輕重スル者アリ。是未<hi rend="small">ダ</hi>醫治ノ最美重賞ヲ知ラ</ab>
+<ab xml:id="c007R07" type="column" n="R07">ザルナリ。予深クコレヲ憐ム。夫<hi rend="small">レ</hi>一握ノ黄金モコレヲ</ab>
+<ab xml:id="c007R08" type="column" n="R08">貧士雙眼ノ感涙ニ比セバ何物ゾ。細ニ察セヨ。彼ノ貧</ab>
+<ab xml:id="c007R09" type="column" n="R09">士ハ醫ニ謝セムト欲スルニ言ナク。酬イムト欲スル</ab>
+<ab xml:id="c007R10" type="column" n="R10">ニ物ナケレバ。唯一身ヲ醫ニ委子テ。自<hi rend="small">ミ</hi>終身不脱ノ負</ab>
+<ab xml:id="c007L01" type="column" n="L01">債者ト謂<hi rend="small">オ</hi>フ者ナリ。若<hi rend="small">シ</hi>夫富戸ハ。自家ノ金玉ヲ以テ其</ab>
+<ab xml:id="c007L02" type="column" n="L02">性命ヲ買得シ。更ニ復<hi rend="small">タ</hi>醫ニ謝スベキノ理ナシト謂<hi rend="small">オ</hi>ヘ</ab>
+<ab xml:id="c007L03" type="column" n="L03">リ。却テ知ラズ自<hi rend="small">ミ</hi>感戴ノ深意ナキトキハ。貴貨モ其價ニ</ab>
+<ab xml:id="c007L04" type="column" n="L04">直<hi rend="small">アタ</hi>ラザルヿヲ。又知ラズ此感戴ノ情ナキトキハ。醫ノ勲</ab>
+<ab xml:id="c007L05" type="column" n="L05">勞モ工人傭夫ノ勞ニ類スルヿヲ。夫<hi rend="small">レ</hi>貧人病ニ罹リ。故</ab>
+<ab xml:id="c007L06" type="column" n="L06">舊モ悉<hi rend="small">ク</hi>コレヲ捐ツルニ至テ。醫特<hi rend="small">ヒトリ</hi>コレガ為ニ無二ノ</ab>
+<ab xml:id="c007L07" type="column" n="L07">友タルヿ屢<hi rend="small">〻</hi>コレアリ。此時ニ至テハ。病者ノ醫ヲ視ル</ab>
+<ab xml:id="c007L08" type="column" n="L08">ヿ。實ニ菩薩ニ遇フガ如シ。醫是ニ於テカ其仁愛ノ情</ab>
+<ab xml:id="c007L09" type="column" n="L09">ヲ以テ。病者ノ望<hi rend="small">ミ</hi>ヲ既ニ消スルニ興シ。又其囬生ノ術</ab>
+<ab xml:id="c007L10" type="column" n="L10">ヲ以テ。活發ノ力ヲ血中ニ注入スベシ。</ab>
+<pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/7"/>
+<ab xml:id="c008R01" type="column" n="R01">若夫醫此心ヲ以テ術ヲ施スモ。寒士貧民深クコレヲ</ab>
+<ab xml:id="c008R02" type="column" n="R02">感戴スルノ情顯レザルトキハ。正ニ知ルベシ治ヲ得タ</ab>
+<ab xml:id="c008R03" type="column" n="R03">ル貧者ハ。富者ニ比スレバ其謝スルノ言切ニシテ。聲</ab>
+<ab xml:id="c008R04" type="column" n="R04">亦大ナルヿヲ。而シテ富者ハ自<hi rend="small">ミ</hi>已ニ醫ノ勞ヲ算清セ</ab>
+<ab xml:id="c008R05" type="column" n="R05">リト謂<hi rend="small">オ</hi>ヒテ。醫ニ感謝スルノ念ナク。却テ其勲勞ヲ輕</ab>
+<ab xml:id="c008R06" type="column" n="R06">視スル者多キヿヲ。</ab>
+<ab xml:id="c008R07" type="column" n="R07">醫其術ヲ行フニ方テハ。宜ク大詳察大精細大切實ヲ</ab>
+<ab xml:id="c008R08" type="column" n="R08">須<hi rend="small">モチ</hi>ヰルベシ。一小事ト雖。コレヲ行フニ方テ必<hi rend="small">ズ</hi>謹慎意</ab>
+<ab xml:id="c008R09" type="column" n="R09">ヲ致シ。其知ル所ノ最良ナル者ニ隨フベシ。又病者ヲ</ab>
+<ab xml:id="c008R10" type="column" n="R10">見ルヿ宜ク正鵠<hi rend="small">マト</hi>ノ如クナルベシ。見テ弓矢ノ如クナ</ab>
+<ab xml:id="c008L01" type="column" n="L01">スベカラズ。又之<hi rend="small">レ</hi>ヲ療スルニ方テハ。試驗ヲ行フガ如</ab>
+<ab xml:id="c008L02" type="column" n="L02">クナルベカラズ。宜ク知ルベシ人ハ天地ノ共ニ生育</ab>
+<ab xml:id="c008L03" type="column" n="L03">スル所ナルヿヲ。○夫<hi rend="small">レ</hi>醫ノ過失ハ之<hi rend="small">レ</hi>ヲ衙庭ニ審查ス</ab>
+<ab xml:id="c008L04" type="column" n="L04">ルヿヲ得ズ。其故ハ療法藥石。皆其症ニ應シテ施スベ</ab>
+<ab xml:id="c008L05" type="column" n="L05">キ者ニシテ。其時已ニ過<hi rend="small">グ</hi>レバ。復<hi rend="small">タ</hi>其症ヲ得ベカラザル</ab>
+<ab xml:id="c008L06" type="column" n="L06">ヲ以テナリ。然レドモ醫ノ胸中。別ニ自<hi rend="small">ミ</hi>欺クベカラザル</ab>
+<ab xml:id="c008L07" type="column" n="L07">ノ訟庭アリテ。此ニ在テハ毫モ依賴スルヿヲ得ズ。唯</ab>
+<ab xml:id="c008L08" type="column" n="L08">一念清淨ニシテ過失ノ悔ナク。自<hi rend="small">ラ</hi>智ヲ盡シ力ヲ盡ス</ab>
+<ab xml:id="c008L09" type="column" n="L09">ヿヲ知テ後。始メテ此庭ノ審責ヲ免ルベキノミ。又假</ab>
+<ab xml:id="c008L10" type="column" n="L10">令<hi rend="small">ヒ</hi>後來術熟シ學積ミ。更ニ良キ療法ヲ發明シ。曩者<hi rend="small">サキ</hi>ノ</ab>
+<pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/8"/>
+<ab xml:id="c009R01" type="column" n="R01">未<hi rend="small">ダ</hi>術ヲ盡サヾルヿヲ悟ルモ。祗悔憐ノ意ヲ生スルノ</ab>
+<ab xml:id="c009R02" type="column" n="R02">ミ。感恨止ミ難キノ苦惱ヲ起スヿナシ。其故ハ當時能<hi rend="small">ク</hi></ab>
+<ab xml:id="c009R03" type="column" n="R03">為シ得ベキ所ノ術ヲ盡セルヲ以テナリ。但切ニ輕浮</ab>
+<ab xml:id="c009R04" type="column" n="R04">ヲ謹ミ。草率ヲ戒メ。虚飾ヲ去リ。特ニ己<hi rend="small">レ</hi>ノ固執スル所</ab>
+<ab xml:id="c009R05" type="column" n="R05">ニ僻シ。或ハ試驗ヲ好ムノ心ヲ止メ。以テ宜ク行フベ</ab>
+<ab xml:id="c009R06" type="column" n="R06">キ所ヲ行ヒ。其職ヲ虚<hi rend="small">ウ</hi>セザルヿヲ要スベシ。若<hi rend="small">シ</hi>否ズシ</ab>
+<ab xml:id="c009R07" type="column" n="R07">テ妄行セバ。必<hi rend="small">ズ</hi>後來遺憾忍ビ難キノ苦ヲ受クベシ。</ab>
+<ab xml:id="c009R08" type="column" n="R08">但才能ト學術ノ二件ヲ以テハ。未<hi rend="small">ダ</hi>足レリトスベカラ</ab>
+<ab xml:id="c009R09" type="column" n="R09">ズ。醫ノ業タル其素行ニ關ルヿ亦大ナリ。蓋其世人ニ</ab>
+<ab xml:id="c009R10" type="column" n="R10">容ラレ。其信任ヲ得ルハ。專<hi rend="small">ラ</hi>素行ニ由ルナリ。何トナレ</ab>
+<ab xml:id="c009L01" type="column" n="L01">バ醫ノ學術ハ。世人ノ能<hi rend="small">ク</hi>測リ知ル所ニ非ザルガ故ニ。</ab>
+<ab xml:id="c009L02" type="column" n="L02">必先<hi rend="small">ヅ</hi>其素行ヲ以テ醫ヲ品セザルヿヲ得ザレバナリ。</ab>
+<ab xml:id="c009L03" type="column" n="L03">故ニ學術超絶ナラズト雖。唯其素行ニヨリテ洪福ヲ</ab>
+<ab xml:id="c009L04" type="column" n="L04">享クルヿヲ得ベク。又才學特拔ノ醫ト雖。素行正シカ</ab>
+<ab xml:id="c009L05" type="column" n="L05">ラザルトキハ。終ニ世ニ知ラレズ。或ハ却テ粗工庸手ノ</ab>
+<ab xml:id="c009L06" type="column" n="L06">名ヲ得ルヿアリ。然レバ醫タル者。其容止亦宜ク其業</ab>
+<ab xml:id="c009L07" type="column" n="L07">ノ貴重ナルニ協フヿヲ要トス。○其大目ヲ擧ゲテコ</ab>
+<ab xml:id="c009L08" type="column" n="L08">レヲ曰ハヾ。誠實友愛端正ニシテ虚飾ナク。輕淡ニシ</ab>
+<ab xml:id="c009L09" type="column" n="L09">テ俚䙝ナラズ。其言行共ニ輕浮ナラズ。瑣細輕淺ノ事</ab>
+<ab xml:id="c009L10" type="column" n="L10">故ハ率<hi rend="small">子</hi>輒<hi rend="small">チ</hi>許容シ。而シテ法令ヲ出スニ方テハ。堅執シ</ab>
+<pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/9"/>
+<ab xml:id="c010R01" type="column" n="R01">テ許サズ。言一タビ發シテ而シテ改メズ。憐恤周至ニ</ab>
+<ab xml:id="c010R02" type="column" n="R02">シテ思慮清淨ニ。其話説甚<hi rend="small">ダ</hi>多カラズ。又沈默ニ過ギズ。</ab>
+<ab xml:id="c010R03" type="column" n="R03">而シテ特ニ新聞奇説ヲ誇張スルヿナク。常ニ病者ノ</ab>
+<ab xml:id="c010R04" type="column" n="R04">ミニ注意シ。細事ト雖謹慎シテ遺<hi rend="small">ワス</hi>ルヽヿナク。看人及<hi rend="small">ヒ</hi></ab>
+<ab xml:id="c010R05" type="column" n="R05">病室有ル所ノ諸件ニ意ヲ用ヰ。其姿態鄙俚ナラズ。浮</ab>
+<ab xml:id="c010R06" type="column" n="R06">華ナラズ。又倨傲ナラズ。必安静沈深ニシテ。志意動キ</ab>
+<ab xml:id="c010R07" type="column" n="R07">易カラザルヲ要トス。其故ハ唯此安静沈深ノ態。以テ</ab>
+<ab xml:id="c010R08" type="column" n="R08">病者ノ信任ヲ得ベキヲ以テナリ。○醫或ハ時樣<hi rend="small">ハヤリ</hi>ノ服</ab>
+<ab xml:id="c010R09" type="column" n="R09">飾ヲ用ヰ。或ハ奇説ノ説ヲ唱ヘ。或ハ誇誕夫ノ賣藥者</ab>
+<ab xml:id="c010R10" type="column" n="R10">流ヲ學テ。以テ聞達ヲ求ムル者アリ。是特ニ當今少壯</ab>
+<ab xml:id="c010L01" type="column" n="L01">醫輩ノ通病ナリ。</ab>
+<ab xml:id="c010L02" type="column" n="L02">然レドモ聞ヲ求ムルハ信ヲ得ルト大ニ異ニシテ。聞ヲ</ab>
+<ab xml:id="c010L03" type="column" n="L03">求メテ却テ信ヲ得ルヲ妨グルヿアリ。而シテ唯信以</ab>
+<ab xml:id="c010L04" type="column" n="L04">テ永久ノ福ヲ得ベシ。夫<hi rend="small">レ</hi>聞ヲ得レバ能其人ヲシテ一</ab>
+<ab xml:id="c010L05" type="column" n="L05">時ニ顯揚セシメ。或ハ大ニ其業ヲ盛ニスト雖。世人新</ab>
+<ab xml:id="c010L06" type="column" n="L06">奇ニ趨ルノ情忽ニ止ムトキハ。顯譽盛業隨テ衰廢スル</ab>
+<ab xml:id="c010L07" type="column" n="L07">ヿ。猶虹霓ノ頓ニ消スルガゴトシ。而シテ沈静誠實更<hi rend="small">アラタ</hi></ab>
+<ab xml:id="c010L08" type="column" n="L08">メズシテ勉ムル者ハ。却テ久ク世ニ顯レザルヿアリ。</ab>
+<ab xml:id="c010L09" type="column" n="L09">是他ナシ。久シテ後始メテ貞固ノ人ノ信愛ヲ得レバ</ab>
+<ab xml:id="c010L10" type="column" n="L10">ナリ。但コレニ因テ又後來永久ノ幸福ヲ願フベシ。</ab>
+<pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/10"/>
+<ab xml:id="c011R01" type="column" n="R01">病者ノ信ヲ致スニ必要ナルノ一事ハ經驗日記ノ著</ab>
+<ab xml:id="c011R02" type="column" n="R02">作ナリ。歎スベシ當今壯年ノ醫輩。多クハ怠リテコレ</ab>
+<ab xml:id="c011R03" type="column" n="R03">ヲ行ハズ。○日暮テ萬籟静息シ。精神鎮靖ナルニ方テ。</ab>
+<ab xml:id="c011R04" type="column" n="R04">醫宜ク再<hi rend="small">ビ</hi>病者晝間ノ症狀ヲ追想シ。其病ノ經過ノ間</ab>
+<ab xml:id="c011R05" type="column" n="R05">切要ナル所ノ症狀ヲ筆記シ。其變換ヲ錄シ。又其發病</ab>
+<ab xml:id="c011R06" type="column" n="R06">ノ因。治療ノ法等。己<hi rend="small">レ</hi>ノ考案ヲ載セ。其投施セルノ藥劑</ab>
+<ab xml:id="c011R07" type="column" n="R07">ヲ記シ。再<hi rend="small">ビ</hi>諸件ヲ熟察スベシ。○但此業ハ毎夕ノ定課</ab>
+<ab xml:id="c011R08" type="column" n="R08">トナシテ。一夕モコレヲ行ハザルヿナカルベシ。○夫<hi rend="small">レ</hi></ab>
+<ab xml:id="c011R09" type="column" n="R09">夜間静寂ノ時ニ於テ。病者ノ症狀及治法等ヲ熟考ス</ab>
+<ab xml:id="c011R10" type="column" n="R10">レバ。晝間騷擾ノ際。思フ所ト異ニシテ。更ニ一新ノ考</ab>
+<ab xml:id="c011L01" type="column" n="L01">案ヲ得ルヿ鮮カラズ。蓋<hi rend="small">シ</hi>夜間静寂ノ時ハ。我ガ内生<hi rend="small">按｜ニ</hi></ab>
+<ab xml:id="c011L02" type="column" n="L02"><hi rend="small">消食。呼吸。血行等ノ機ヲ總稱シテ内生ト謂ヒ又コレ｜ニ對シテ言語。動作。意識等ノ機ヲ外生ト謂フナリ</hi></ab>
+<ab xml:id="c011L03" type="column" n="L03">寤覺スル時ナレバ。其考索スル所。此時ニ於テ始メテ</ab>
+<ab xml:id="c011L04" type="column" n="L04">深ク我ガ内生ニ透徹シ。眞智ノ區域ニ入ルヿヲ得ル</ab>
+<ab xml:id="c011L05" type="column" n="L05">ナリ。其故ハ凡<hi rend="small">ソ</hi>事我カ最内ニ感徹シ。我<hi rend="small">レ</hi>コレヲ知ラザ</ab>
+<ab xml:id="c011L06" type="column" n="L06">ルトキモ。心常ニコレヲ思フ<hi rend="small">按ニ夢寐ノ中ニモコ｜レヲ思フガ如キヲ云</hi>ガ如</ab>
+<ab xml:id="c011L07" type="column" n="L07">キニ至テ。始メテ我其事ニ全熟シ。コレニ因テ大發明</ab>
+<ab xml:id="c011L08" type="column" n="L08">ヲ得ルニ至ルヲ以テナリ。○人曾奈<hi rend="small"><unclear>テ子ウ</unclear></hi>端<hi rend="small">トン</hi><hi rend="small">西洋古昔ノ｜星學家ノ名</hi>ニ</ab>
+<ab xml:id="c011L09" type="column" n="L09">向テ。君何ヲ以テ其異常ノ大發明ヲ得シヤト問ヒケ</ab>
+<ab xml:id="c011L10" type="column" n="L10">レバ。答ヘテ我常ニコレヲ思フノミト曰ヘルトゾ。</ab>
+<pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/11"/>
+<ab xml:id="c012R01" type="column" n="R01">肢體ノ勤勞ハ。假令<hi rend="small">ヒ</hi>黽勉ヲ極ムト雖。唯是ノミヲ以テ</ab>
+<ab xml:id="c012R02" type="column" n="R02">ハ良工ノ地ニ到リ難シ。唯其事ヲ意識ノ最内ニ記刻</ab>
+<ab xml:id="c012R03" type="column" n="R03">スルノ後。始メテ良工トナルベキナリ。凡<hi rend="small">ソ</hi>療法善ク其</ab>
+<ab xml:id="c012R04" type="column" n="R04">病ニ應セムニハ。必一病ゴトニ新ニ其治法ヲ考定ス</ab>
+<ab xml:id="c012R05" type="column" n="R05">ルヿヲ要トス。一治法ニシテ而シテ能ク通シテ數病</ab>
+<ab xml:id="c012R06" type="column" n="R06">者ニ應スル者ハ未<hi rend="small">ダ</hi>コレアラズ。</ab>
+<ab xml:id="c012R07" type="column" n="R07">故ニ予ハ此日課ヲ以テ啻ニ信ヲ得ルノ良策トナス</ab>
+<ab xml:id="c012R08" type="column" n="R08">ノミナラズ。醫術ヲ行フニ於テ其術ニ大且<hi rend="small">ツ</hi>全ヲ欲ス</ab>
+<ab xml:id="c012R09" type="column" n="R09">ル者。缺クベカラザルノ要務トス。古昔ノ名醫豹<hi rend="small">ブー</hi>爾<hi rend="small">ル</hi>法<hi rend="small">ハー</hi></ab>
+<ab xml:id="c012R10" type="column" n="R10">歇<hi rend="small">ヘ</hi>。弗<hi rend="small">フ</hi>毘<hi rend="small">ビー</hi>埤<hi rend="small">デ</hi><unclear>兜</unclear><hi rend="small">ル</hi>忽<hi rend="small">ホ</hi>弗<hi rend="small">フ</hi>滿<hi rend="small">マン</hi>。斯<hi rend="small">ス</hi>突<hi rend="small">ト</hi>魯<hi rend="small">ル</hi>連<hi rend="small">レン</hi>叮<hi rend="small">チン</hi><hi rend="small">共ニ｜人名</hi>等。皆此日課ヲ行</ab>
+<ab xml:id="c012L01" type="column" n="L01">ヒ。且其鴻益アルヿヲ稱ス。以テコレヲ證スベシ。○此</ab>
+<ab xml:id="c012L02" type="column" n="L02">業更ニ大益アリ。其故ハ此課ヲ行フノ間。自<hi rend="small">オ</hi>積テ一部</ab>
+<ab xml:id="c012L03" type="column" n="L03">ノ經驗書ヲ得ベクシテ。其集ムル所皆己<hi rend="small">レ</hi>ノ親驗スル</ab>
+<ab xml:id="c012L04" type="column" n="L04">所ナルヲ以テ。自<hi rend="small">ミ</hi>其行フ所ノ治法ヲ顧ミ。其建議ト治</ab>
+<ab xml:id="c012L05" type="column" n="L05">法ト年ヲ經テ漸<hi rend="small">ク</hi>改マルヿヲ囬想シ。大發明ヲ得ルヿ</ab>
+<ab xml:id="c012L06" type="column" n="L06">アレバナリ。尚且病者ニ在テハ其利益最<hi rend="small">モ</hi>大ナリ。何ト</ab>
+<ab xml:id="c012L07" type="column" n="L07">ナレバ數歳ノ後ニ至テモ。醫。病者ノ曾<hi rend="small">テ</hi>患フル所ノ病</ab>
+<ab xml:id="c012L08" type="column" n="L08">ヲ審檢シ。其體質ヲ詳明シ。且彼此ノ症狀ニ於テ偉功</ab>
+<ab xml:id="c012L09" type="column" n="L09">アリシ藥材ヲ詳記スルヿヲ得レバナリ。是蓋<hi rend="small">シ</hi>病者ニ</ab>
+<ab xml:id="c012L10" type="column" n="L10">利アルヿ淺小ナラズ。</ab>
+<pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/12"/>
+<ab xml:id="c013R01" type="column" n="R01">病者ヲ診問スルモ亦一ノ要件ナリ。○若<hi rend="small">シ</hi>夫單ニ病者</ab>
+<ab xml:id="c013R02" type="column" n="R02">ヲ一看スルヲ以テコレヲ診問ト名ヅケ。其數幾囬ヲ</ab>
+<ab xml:id="c013R03" type="column" n="R03">數ヘテ以テ醫家用心ノ疏密ヲ論ゼバ。醫診問スルノ</ab>
+<ab xml:id="c013R04" type="column" n="R04">間ハ幾時ニシテ可ナラムカ。○古賢森<hi rend="small">シム</hi>墨<hi rend="small">メ</hi>爾<hi rend="small">ル</hi>滿<hi rend="small">マン</hi>曰ク意<hi rend="small"><unclear>アロ</unclear></hi></ab>
+<ab xml:id="c013R05" type="column" n="R05">喜<hi rend="small"><unclear>アロ</unclear></hi>頭腦ハ足ノ如ク疾走スルヿヲ得ズト。<hi rend="small">按ニ脚歩ハ｜疾キヿヲ得</hi></ab>
+<ab xml:id="c013R06" type="column" n="R06"><hi rend="small">ルモ考按ハ走ルガ如ク｜速ナルヿヲ得ザルヲ云</hi>夫<hi rend="small">レ</hi>此ノ如ク行走問候スルハ。</ab>
+<ab xml:id="c013R07" type="column" n="R07">猶平時ノ存問ノ如シ。何ゾ治術ニ利アラムヤ。○若<hi rend="small">シ</hi>夫</ab>
+<ab xml:id="c013R08" type="column" n="R08">病者ヲ診問スルノ眞訣ハ。宜ク安静徐緩ニシテ精神</ab>
+<ab xml:id="c013R09" type="column" n="R09">ヲ鎭定シ。其間太<hi rend="small">ハナハダ</hi>速ナルベカラズ。醫病家ニ在ル間ハ。</ab>
+<ab xml:id="c013R10" type="column" n="R10">必<hi rend="small">ズ</hi>始終病室ニアリテ。專<hi rend="small">ラ</hi>病者ノ症狀及<hi rend="small">ヒ</hi>其所為ニ注意</ab>
+<ab xml:id="c013L01" type="column" n="L01">スベシ。診問此ノ如キノ法ヲ得テ始メテ其目的ニ協</ab>
+<ab xml:id="c013L02" type="column" n="L02">フヿヲ得。特ニ二般ノ利アリ。即<hi rend="small">チ</hi>其一ハ是ニヨリテ醫</ab>
+<ab xml:id="c013L03" type="column" n="L03">ノ用心ノ切ナルヿヲ病者ニ知ラシメ。以テ其信任ヲ</ab>
+<ab xml:id="c013L04" type="column" n="L04">得ベキニアリ。其二ハコレニ因テ醫ト病者ト親交始</ab>
+<ab xml:id="c013L05" type="column" n="L05">メテ密ナルコトヲ得テ。一種未審ノ交感ヲ此ニ生シ。</ab>
+<ab xml:id="c013L06" type="column" n="L06">病者ハ醫ヲ信スルヿ最<hi rend="small">モ</hi>深ク。醫ハ病者ヲ察スルヿ最</ab>
+<ab xml:id="c013L07" type="column" n="L07">至ルヿヲ得ベキナリ。○此交感ハ實ニ特異ノ精神力</ab>
+<ab xml:id="c013L08" type="column" n="L08">ニシテ。此感ヲ生シテ後。始メテ病者固有ノ性ト。其内</ab>
+<ab xml:id="c013L09" type="column" n="L09">部ノ狀態トヲ察スルヿヲ得ベク。又其病患ヲ除カム</ab>
+<ab xml:id="c013L10" type="column" n="L10">ガ為ニ。良能實ニ如何ノ藥ヲ要スルカトイフヿヲ知</ab>
+<pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/13"/>
+<ab xml:id="c014R01" type="column" n="R01">ルベク。又此間患者ノ心思フ所ノ事。直<hi rend="small">チ</hi>ニ醫ノ心ニ徹</ab>
+<ab xml:id="c014R02" type="column" n="R02">スルヿヲ得ルナリ。○夫<hi rend="small">レ</hi>此ノ如キ診問ハ。一囬ト雖。尋</ab>
+<ab xml:id="c014R03" type="column" n="R03">常急卒ノ診問數囬ニ勝ルヿ多シ。特ニ慢性病ノ如キ</ab>
+<ab xml:id="c014R04" type="column" n="R04">ハ。頻數ニ診問スレバ。醫其病狀ニ見慣レテ。却テ明辨</ab>
+<ab xml:id="c014R05" type="column" n="R05">詳察ヲ妨グルヿアリ。是所謂<hi rend="small">イハユル</hi>樹木ヲ數ヘ盡クシテ林</ab>
+<ab xml:id="c014R06" type="column" n="R06">ヲ見ザルノ理ナリ。此時ニ於テハ。診問ノ日ヲ延ブル</ab>
+<ab xml:id="c014R07" type="column" n="R07">ヿ一二日ナルヲ最良ノ法トス。コレニ因テ視ル所一</ab>
+<ab xml:id="c014R08" type="column" n="R08">新ヲ得。前日曾<hi rend="small">テ</hi>省セザリシ事件モ。今ハ詳明ナルヿヲ</ab>
+<ab xml:id="c014R09" type="column" n="R09">得ルナリ。○但少壯ノ醫。或ハ自<hi rend="small">ミ</hi>尊大ニシテ屢<hi rend="small">〻</hi>診問セ</ab>
+<ab xml:id="c014R10" type="column" n="R10">ザル者アリ。コレ戒メザルベカラズ。總テ病候ヲ明知</ab>
+<ab xml:id="c014L01" type="column" n="L01">シ。且<hi rend="small">ツ</hi>病者ノ信ヲ失ハザルガ為ニハ。屢<hi rend="small">〻</hi>病者ヲ看ルヲ</ab>
+<ab xml:id="c014L02" type="column" n="L02">以テ第一ノ要務トナス。○唯無益ニ屢<hi rend="small">〻</hi>診シテ病者ニ</ab>
+<ab xml:id="c014L03" type="column" n="L03">厭苦ノ意ヲ生セシメ。或ハ却テ醫ノ鄭重ニ過グルヲ</ab>
+<ab xml:id="c014L04" type="column" n="L04">誇ラシムルニ至ルヿアリ。是宜<hi rend="small">シ</hi>ク警ムベキ所ナリ。</ab>
+<ab xml:id="c014L05" type="column" n="L05">啻ニ病ヲ治スルノミナラズ。不治ノ病ニ値テ其生命</ab>
+<ab xml:id="c014L06" type="column" n="L06">ヲ保全シ其痛苦ヲ緩解スルハ。是醫ノ職ニシテ又其</ab>
+<ab xml:id="c014L07" type="column" n="L07">一大勲勞ナリ。然ルニ醫或ハ其治スベカラザルノ診</ab>
+<ab xml:id="c014L08" type="column" n="L08">決スルトキハ。勇進ノ意ヲ失ヒテ。遂ニ病者ヲ怠慢シ。或</ab>
+<ab xml:id="c014L09" type="column" n="L09">ハ棄テヽ省ミザル者アリ。是惑<hi rend="small">ヒ</hi>ノ大ナル者ナリ。此症</ab>
+<ab xml:id="c014L10" type="column" n="L10">ニ於テ醫既ニ其術ヲ施ス所ナキトキハ。醫ヲ要スル所</ab>
+<pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/14"/>
+<ab xml:id="c015R01" type="column" n="R01">ナシト雖。豈人ニシテコレヲ憐マザルベケムヤ。夫痛</ab>
+<ab xml:id="c015R02" type="column" n="R02">苦甚シキ者ト雖。治スベキノ望アルトキハ。亦コレニ堪</ab>
+<ab xml:id="c015R03" type="column" n="R03">ヘ易シ。然レドモ既ニ治スベキノ望ナク。劇痛苦悶堪ヘ</ab>
+<ab xml:id="c015R04" type="column" n="R04">難キノ患者ニ於テハ。是醫ノ宜ク友愛憐恤スベキノ</ab>
+<ab xml:id="c015R05" type="column" n="R05">最大ナル者ナリ。此時ニ於テ病者ヲシテ其生ヲ厭フ</ab>
+<ab xml:id="c015R06" type="column" n="R06">ニ至ラザラシメ。其將ニ消セムトスルノ望ヲ增息セ</ab>
+<ab xml:id="c015R07" type="column" n="R07">シメ。假令<hi rend="small">ヒ</hi>其生ヲ救ハザルモ。コレヲ慰スルハ是<hi rend="small">レ</hi>仁ノ</ab>
+<ab xml:id="c015R08" type="column" n="R08">大ナル者ナリ。況<hi rend="small">ヤ</hi>病既ニ危險ヲ極ムト雖。吾輩未<hi rend="small">ダ</hi>其救</ab>
+<ab xml:id="c015R09" type="column" n="R09">フベカラザルヿヲ必スベカラズ。經過ノ間或ハ體機</ab>
+<ab xml:id="c015R10" type="column" n="R10">一變シ。或ハ外物ノ變換ニ因テ病機改革シ。再<hi rend="small">ビ</hi>一方ヲ</ab>
+<ab xml:id="c015L01" type="column" n="L01">行ヒテ。コレヲ救フベキニ至ルヿアルニ於テヲヤ。○</ab>
+<ab xml:id="c015L02" type="column" n="L02">故ニ予ハ次ノ二句ヲ以テ醫ヲ行フノ間必要ノ一律</ab>
+<ab xml:id="c015L03" type="column" n="L03">トス。曰ク望ヲ失フヿナカレ勇ヲ失フヿナカレ夫<hi rend="small">レ</hi>望</ab>
+<ab xml:id="c015L04" type="column" n="L04">ハ慮ヲ生ゼシメ。精神ニ新案新試ノ工夫ヲ起サシム。</ab>
+<ab xml:id="c015L05" type="column" n="L05">是ニ因テ能<hi rend="small">ク</hi>能ハザルノ事ヲ成サシムルヿアリ。凡<hi rend="small">ソ</hi>人</ab>
+<ab xml:id="c015L06" type="column" n="L06">既ニ望ナケレバ復思ハズ。一意任從シ。精神萎死スル</ab>
+<ab xml:id="c015L07" type="column" n="L07">ハ。是<hi rend="small">レ</hi>其必<hi rend="small">ズ</hi>由テ致ス所ナリ。乃病者ハ必死ヲ免レズ。其</ab>
+<ab xml:id="c015L08" type="column" n="L08">故ハ救フ者先<hi rend="small">ヅ</hi>死セルヲ以テナリ。○故ニ病者正ニ死</ab>
+<ab xml:id="c015L09" type="column" n="L09">スル時ニ方テモ。醫未<hi rend="small">ダ</hi>棄テ去ルベカラズ。假令<hi rend="small">ヒ</hi>コレヲ</ab>
+<ab xml:id="c015L10" type="column" n="L10">救ヒ得ザルモ。其苦惱ヲ減シ。安<hi rend="small">ン</hi>ジテ死ニ就カシムル</ab>
+<pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/15"/>
+<ab xml:id="c016R01" type="column" n="R01">ヿヲ得ルトキハ。コレヲ德惠ト謂ハザルベケムヤ。</ab>
+<ab xml:id="c016R02" type="column" n="R02">夫人ノ生ヲ保全シ。務メテコレヲ長カラシムルハ。是</ab>
+<ab xml:id="c016R03" type="column" n="R03">醫ノ最大目的ナリ。故ニ凡<hi rend="small">ソ</hi>人ノ生ヲ短縮スル所ノ事</ab>
+<ab xml:id="c016R04" type="column" n="R04">ハ。醫タル者誓テコレヲ為サヾルナリ。○此一事蓋<hi rend="small">シ</hi>輕<hi rend="small">ン</hi></ab>
+<ab xml:id="c016R05" type="column" n="R05">ズヘカラザルノ要務ナリ。醫宜<hi rend="small">シ</hi>ク毫釐モコレヲ犯ス</ab>
+<ab xml:id="c016R06" type="column" n="R06">ベカラズ。若<hi rend="small">シ</hi>夫輕忽ナルトキハ其禍災測ルベカラズ。然</ab>
+<ab xml:id="c016R07" type="column" n="R07">レドモ世醫コレヲ戒ムルヿ。未<hi rend="small">ダ</hi>能<hi rend="small">ク</hi>嚴ト密トヲ極メザル</ab>
+<ab xml:id="c016R08" type="column" n="R08">ナリ。○若<hi rend="small">シ</hi>夫不治ノ病ヲ得テ苦惱スル者。自<hi rend="small">ミ</hi>死ヲ願フ</ab>
+<ab xml:id="c016R09" type="column" n="R09">ガゴトキ。或ハ妊婦ノ病危殆ニ至ラムト欲スルガ如</ab>
+<ab xml:id="c016R10" type="column" n="R10">キニ遇テハ善人ノ胸中ト雖。此不幸ノ患者ヲシテ少<hi rend="small">イサヽ</hi></ab>
+<ab xml:id="c016L01" type="column" n="L01">時<hi rend="small">カ</hi>モ早ク。此苦惱ヲ免レシメ。或ハ其胎兒ノ命ヲ以テ。</ab>
+<ab xml:id="c016L02" type="column" n="L02">母ノ安全ニ充テムヿ。是啻ニ不仁ニアラザルノミナ</ab>
+<ab xml:id="c016L03" type="column" n="L03">ラズ。亦醫ノ職タル所ナラムト謂<hi rend="small">オ</hi>フニ至ルベシ。○此</ab>
+<ab xml:id="c016L04" type="column" n="L04">言頗<hi rend="small">ル</hi>理アルニ似タリト雖。是實ハ謬言ナリ。而シテ此</ab>
+<ab xml:id="c016L05" type="column" n="L05">言ニ從フ者ハ。極メテ殘毒可罪ノ徒トス。何トナレバ</ab>
+<ab xml:id="c016L06" type="column" n="L06">此言ニ據レバ。全ク醫ノ本體ヲ失フヲ以テノ故ナリ。</ab>
+<ab xml:id="c016L07" type="column" n="L07">夫醫ハ生命ヲ保全スル一事ノ外ニ為スベキノ事ナ</ab>
+<ab xml:id="c016L08" type="column" n="L08">ク。又敢<hi rend="small">テ</hi>為スヿヲ得ベカラズ。而シテ其為ス所ノヿ。能<hi rend="small">ク</hi></ab>
+<ab xml:id="c016L09" type="column" n="L09">人ノ為ニ幸福タルベキカ。或ハ不幸タルベキカ。或ハ</ab>
+<ab xml:id="c016L10" type="column" n="L10">其事貴ブベキカ。或ハ賤ムベキカトイフハ。是醫ノ關</ab>
+<pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/16"/>
+<ab xml:id="c017R01" type="column" n="R01">リ知ル所ニアラザルナリ。醫若<hi rend="small">シ</hi>一タビ前議ヲ許可ス</ab>
+<ab xml:id="c017R02" type="column" n="R02">ルガ如キハ。其由テ致ス所恐ルベク。且醫ハ世間最險</ab>
+<ab xml:id="c017R03" type="column" n="R03">ノ人トナスベキニ至ル。其故ハ醫若<hi rend="small">シ</hi>一タビ此戒ヲ破</ab>
+<ab xml:id="c017R04" type="column" n="R04">リ。其死ヲ促スヲ以テ必要トナスヿアルトキハ。其他病</ab>
+<ab xml:id="c017R05" type="column" n="R05">ヲ療スルニ方テモ。亦人命ヲ貴シトセザルニ至ルベ</ab>
+<ab xml:id="c017R06" type="column" n="R06">キヲ以テナリ。</ab>
+<ab xml:id="c017R07" type="column" n="R07">但<hi rend="small">シ</hi>啻ニ其術ヲ以テスルノミナラズ。言ヲ以テモ亦能<hi rend="small">ク</hi></ab>
+<ab xml:id="c017R08" type="column" n="R08">患者ノ命ヲ短縮スルヿアリ。而シテ醫固ヨリ故<hi rend="small">コトサラ</hi>ニコ</ab>
+<ab xml:id="c017R09" type="column" n="R09">レヲ為スニ非ズト雖。或ハ知ラズシテ死ヲ促スニ至</ab>
+<ab xml:id="c017R10" type="column" n="R10">ルヿアリ。故ニ常ニコレヲ戒慎シ。凡<hi rend="small">ソ</hi>患者ヲ畏縮セシ</ab>
+<ab xml:id="c017L01" type="column" n="L01">メ。其勇ヲ減スルノ事件ハ。悉<hi rend="small">ク</hi>コレヲ忌避スルヿ。是醫</ab>
+<ab xml:id="c017L02" type="column" n="L02">ノ貴靈ナル職務ナリ。故ニ凡<hi rend="small">ソ</hi>病者ノタメニ有害ニシ</ab>
+<ab xml:id="c017L03" type="column" n="L03">テ。或ハ其命ヲ短縮セシムベキノ事ハ。毫髮モ醫ヨリ</ab>
+<ab xml:id="c017L04" type="column" n="L04">コレヲ出スベカラズ。其言語及<hi rend="small">ヒ</hi>其體格姿態必<hi rend="small">ズ</hi>精爽ナ</ab>
+<ab xml:id="c017L05" type="column" n="L05">ルヿヲ要スベシ。夫<hi rend="small">レ</hi>病者自<hi rend="small">ミ</hi>死生ヲ疑フニ至テハ。醫ヲ</ab>
+<ab xml:id="c017L06" type="column" n="L06">見テ以テ己<hi rend="small">レ</hi>ノ死生ヲ决セムト欲シ。醫ノ眼光如何醫</ab>
+<ab xml:id="c017L07" type="column" n="L07">ノ容姿如何ヲ見テ。以テ其判决スル所ヲ察スルナリ。</ab>
+<ab xml:id="c017L08" type="column" n="L08">而シテ恐悶驚ノ三者ハ。最危ノ殄毒ニシテ。直<hi rend="small">チ</hi>ニ生力</ab>
+<ab xml:id="c017L09" type="column" n="L09">ヲ萎憊セシムルヿハ。是必定ノ一事ナリ。又望ト勇ト</ab>
+<ab xml:id="c017L10" type="column" n="L10">ハ。最大活潑ノ藥ニシテ。其力或ハ能<hi rend="small">ク</hi>諸藥ニ超絶シ。若<hi rend="small">シ</hi></ab>
+<pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/17"/>
+<ab xml:id="c018R01" type="column" n="R01">コレナキトキハ。最良ノ藥ト雖其力ヲ失フヿ。是亦必定</ab>
+<ab xml:id="c018R02" type="column" n="R02">ノ一事ナリ。故ニ醫宜<hi rend="small">シ</hi>ク患者ヲシテ望ト勇トヲ失ハ</ab>
+<ab xml:id="c018R03" type="column" n="R03">ザラシムルヿヲ務メ。寧<hi rend="small">ロ</hi>其病ヲ輕易ニシ。諸<hi rend="small">〻</hi>ノ危險ヲ</ab>
+<ab xml:id="c018R04" type="column" n="R04">掩匿シ。若<hi rend="small">シ</hi>危險愈<hi rend="small">〻</hi>增スニ至テハ。愈<hi rend="small">〻</hi>其勇ヲ顯シ。特ニ疑</ab>
+<ab xml:id="c018R05" type="column" n="R05">惑决シ難キノヿアルニ方テハ。其内情ヲ現スヿナカ</ab>
+<ab xml:id="c018R06" type="column" n="R06">ルベシ。若<hi rend="small">シ</hi>夫日後醫ノ病ヲ視ルヿ輕キニ過グルトナ</ab>
+<ab xml:id="c018R07" type="column" n="R07">シ。或ハ診察ヲ誤レリトスルノ責ヲ塞ガムガ為ニハ。</ab>
+<ab xml:id="c018R08" type="column" n="R08">醫宜ク患者ノ親眷ニ一封ノ書ヲ贈リ。以テ病ノ眞態</ab>
+<ab xml:id="c018R09" type="column" n="R09">ヲ明告スベシ。特ニ輕忽怠リ易キ者ニ在テハ。病ヲ記</ab>
+<ab xml:id="c018R10" type="column" n="R10">スルヿ輕カラムヨリハ寧<hi rend="small">ロ</hi>重カルベシ。○醫或ハ病者</ab>
+<ab xml:id="c018L01" type="column" n="L01">ニ其病ノ險ナルヲ告ゲ。或ハ其當ニ死スベキヲ告ゲ</ab>
+<ab xml:id="c018L02" type="column" n="L02">テ匿サヾル者アリ。豈惡ムベキノ甚シキナラズヤ。又</ab>
+<ab xml:id="c018L03" type="column" n="L03">病者ノ親眷醫ニ向テ其生死ヲ詰問スルガ如キハ。豈</ab>
+<ab xml:id="c018L04" type="column" n="L04">コレヲ乖<hi rend="small">タガ</hi>ハズト謂フベケムヤ。凡<hi rend="small">ソ</hi>豫<hi rend="small">メ</hi>生死ヲ卜スルハ</ab>
+<ab xml:id="c018L05" type="column" n="L05">醫ノ關リ知ル所ニアラズ。人亦コレヲ醫ニ問フヿヲ</ab>
+<ab xml:id="c018L06" type="column" n="L06">得ベカラズ。夫<hi rend="small">レ</hi>死ヲ告グルヲ死ヲ與フルト名ヅク。醫</ab>
+<ab xml:id="c018L07" type="column" n="L07">モト生ヲ保全スルノ業ニシテ。安<hi rend="small">イヅクン</hi>ゾ死ヲ與フルヿヲ</ab>
+<ab xml:id="c018L08" type="column" n="L08">為スベケムヤ。○若<hi rend="small">シ</hi>夫<hi rend="small">レ</hi>患者尚<hi rend="small">ホ</hi>理スベキノ事アルヲ以</ab>
+<ab xml:id="c018L09" type="column" n="L09">テ名トシ。其病ノ眞態ヲ知ラムヿヲ求ムルモ。醫未<hi rend="small">ダ</hi>直<hi rend="small">チ</hi></ab>
+<ab xml:id="c018L10" type="column" n="L10">ニ其生望ヲ絶タシムベカラズ。予嘗<hi rend="small">テ</hi>二病者ヲ知ル。名</ab>
+<pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/18"/>
+<ab xml:id="c019R01" type="column" n="R01">醫モ其懇求ノ切ナルガタメニ動カサレ。遂ニ其病ノ</ab>
+<ab xml:id="c019R02" type="column" n="R02">不治ナルヿヲ告グ。爾後日ナラズシテ病者自盡セリ。</ab>
+<ab xml:id="c019R03" type="column" n="R03">啻ニ生命ノミナラズ。更ニ貴ブベキ所ノ名譽ト雖。患</ab>
+<ab xml:id="c019R04" type="column" n="R04">者ノ生命危殆ナルニ至テハ。醫コレヲ此ニ賭セザル</ab>
+<ab xml:id="c019R05" type="column" n="R05">ヿヲ得ズ。此ニ一條ノ險途アリ。是蓋<hi rend="small">シ</hi>醫術中最難ノ事</ab>
+<ab xml:id="c019R06" type="column" n="R06">ニ屬シ。眞智ニ非ザルヨリハ迷誤シ易ク。唯最貴ノ眞</ab>
+<ab xml:id="c019R07" type="column" n="R07">理ヲ思フ者ノミ。能<hi rend="small">ク</hi>誤ラザルヿヲ得ベシ。其險途ト云</ab>
+<ab xml:id="c019R08" type="column" n="R08">ハ。即醫ノ心謂<hi rend="small">オ</hi>ヘラク。病者ヲ救フベキ藥唯一アリ。而</ab>
+<ab xml:id="c019R09" type="column" n="R09">シテ其應否疑フベク。試用危險ナリ。若<hi rend="small">シ</hi>夫<hi rend="small">レ</hi>此藥適應セ</ab>
+<ab xml:id="c019R10" type="column" n="R10">ザルニ至テハ。人其罪ヲ悉<hi rend="small">ク</hi>醫ニ歸スベシ。眞理ニ晦キ</ab>
+<ab xml:id="c019L01" type="column" n="L01">者ハ則曰ハム。其コレヲ殺セルガ如クナラシメムヨ</ab>
+<ab xml:id="c019L02" type="column" n="L02">リハ。寧<hi rend="small">ロ</hi>病者ノ自<hi rend="small">オ</hi>死スルニ如カズト。而シテ其救生ノ</ab>
+<ab xml:id="c019L03" type="column" n="L03">試驗ヲ怠ルベシ。然レドモ眞正ノ醫ハ唯患者ノ有益ヲ</ab>
+<ab xml:id="c019L04" type="column" n="L04">思フノミニシテ。其他ヲ省ミズ乃謂<hi rend="small">オ</hi>ラク。醫若其譽ヲ</ab>
+<ab xml:id="c019L05" type="column" n="L05">貴ブヿ病者ノ性命ヨリモ重キトキハ。是即私利ヲ思フ</ab>
+<ab xml:id="c019L06" type="column" n="L06">ニシテ。醫術ノ本意ニ悖ルヿ甚シ。又謂<hi rend="small">オ</hi>ラク凡療法其</ab>
+<ab xml:id="c019L07" type="column" n="L07">當否ヲ顧ミテ而シテ後ニ施スベキ者ニ非ズ。唯其目</ab>
+<ab xml:id="c019L08" type="column" n="L08">的ノ在ル所ニ隨フノミ。故ニ唯其職ト情意トノ可否</ab>
+<ab xml:id="c019L09" type="column" n="L09">スル所ニ隨ヒ。成否如何ニ至テハ。醫ノコレヲ憂フベ</ab>
+<ab xml:id="c019L10" type="column" n="L10">キ所ニ非ズト。乃此一藥ヲ用ヰテ以テ病者ノ救否ヲ</ab>
+<pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/19"/>
+<ab xml:id="c020R01" type="column" n="R01">試ムルヿ亦難カラズ。而シテ其適應スルニ至テハ。其</ab>
+<ab xml:id="c020R02" type="column" n="R02">好意ノ勞大勲ヲ呈シ。又不幸ニシテ病者死スルニ方</ab>
+<ab xml:id="c020R03" type="column" n="R03">テハ。更ニ大ナル功勲ヲ得ルナリ。何トナレバ。此時ニ</ab>
+<ab xml:id="c020R04" type="column" n="R04">於テハ。醫其病者ニ無上ノ寶ヲ贈レルヲ以テナリ。而</ab>
+<ab xml:id="c020R05" type="column" n="R05">シテ世人其醫ヲ謗ルヿ愈<hi rend="small">〻</hi>多ケレバ。醫ノ意内自<hi rend="small">ミ</hi>其常</ab>
+<ab xml:id="c020R06" type="column" n="R06">人ニ卓越スルヲ知ルヿ亦愈<hi rend="small">〻</hi>多シ。此ノ如キ時ハ。世人</ab>
+<ab xml:id="c020R07" type="column" n="R07">ノ褒賞ヲ得ルニ比スレバ。其中心ノ喜實<hi rend="small">カ</hi>ニ大ナリ。○</ab>
+<ab xml:id="c020R08" type="column" n="R08">凡<hi rend="small">ソ</hi>醫。病ヲ療スルニ方テハ。世人ノ謬論惑説ヲ受クル</ab>
+<ab xml:id="c020R09" type="column" n="R09">ヿヲ免レズ。故ニ宜ク豫<hi rend="small">メ</hi>病者ト醫ト其一半ヲ負フベ</ab>
+<ab xml:id="c020R10" type="column" n="R10">シト定ムベシ。其當否ト世評トハ醫コレヲ如何トモ</ab>
+<ab xml:id="c020L01" type="column" n="L01">スベカラズ。故ニ始メヨリ其毁譽ニ關ルヿナカルベ</ab>
+<ab xml:id="c020L02" type="column" n="L02">シ。但コレヲ良醫ニ問ハヾ。彼<hi rend="small">レ</hi>應<hi rend="small">ニ</hi>汝ニ説クベシ。其療法</ab>
+<ab xml:id="c020L03" type="column" n="L03">當ラザルノ症ニ於テハ。其術ヲ盡シ勞ヲ致スヿ。適中</ab>
+<ab xml:id="c020L04" type="column" n="L04">セル症ニ比スレバ更ニ多ク。又コレニ因テ中情ノ忠</ab>
+<ab xml:id="c020L05" type="column" n="L05">ヲ盡スヿ更ニ大ナルヿヲ。○施術ノ際。醫ノ能<hi rend="small">ク</hi>スベキ</ab>
+<ab xml:id="c020L06" type="column" n="L06">所ノヿハ。唯自<hi rend="small">ミ</hi>其職ニ負カザルヲ知ルノ一事ノミ。而</ab>
+<ab xml:id="c020L07" type="column" n="L07">シテ是既ニ以テ足レリトスベシ。誰カ能<hi rend="small">ク</hi>此重賞ヲ奪</ab>
+<ab xml:id="c020L08" type="column" n="L08">フヿヲ得ムヤ。若<hi rend="small">シ</hi>夫<hi rend="small">レ</hi>世人此意ヲ省セズ。誤テ詆謗スル</ab>
+<ab xml:id="c020L09" type="column" n="L09">者アルモ。醫自<hi rend="small">ミ</hi>別ニ重賞ノ在ルアリ。豈憂フルニ足ラ</ab>
+<ab xml:id="c020L10" type="column" n="L10">ムヤ。</ab>
+<pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/20"/>
+<ab xml:id="c021R01" type="column" n="R01">凡<hi rend="small">ソ</hi>醫ニ其施治ヲシテ艱難ナラシメ。且其業ヲシテ勞</ab>
+<ab xml:id="c021R02" type="column" n="R02">煩ナラシムル者ハ。有形ノ病ニ在ルヨリハ。却テ人ノ</ab>
+<ab xml:id="c021R03" type="column" n="R03">意思各異ナルニ在ル者多シ。○諸般ノ謬見。其智愚ノ</ab>
+<ab xml:id="c021R04" type="column" n="R04">差別。性質天禀。其他百般ノ事故。相聚リテ以テ善事ヲ</ab>
+<ab xml:id="c021R05" type="column" n="R05">妨グルヿ多シ。是ニ於テ醫又通俗ノ才ナキヿヲ得ズ。</ab>
+<ab xml:id="c021R06" type="column" n="R06">但<hi rend="small">シ</hi>醫ノ業タル。此ノ如キ際ニ會フヿ最多シ。故ニ稍其</ab>
+<ab xml:id="c021R07" type="column" n="R07">素質アル者ハ。直<hi rend="small">チ</hi>ニ此學ヲ了得スベシ。○人ヲ知リ。情</ab>
+<ab xml:id="c021R08" type="column" n="R08">ヲ察シ。機ヲ觀ルハ。即<hi rend="small">チ</hi>此學ノ師ナリ。以テ百般ノ妨礙</ab>
+<ab xml:id="c021R09" type="column" n="R09">ヲ破リ。其目的ヲ達スルニ足ルベシ。其律ノ如キハコ</ab>
+<ab xml:id="c021R10" type="column" n="R10">レヲ擧グルヿヲ得ズ。假令<hi rend="small">ヒ</hi>コレヲ擧グルモ。亦實ニ益</ab>
+<ab xml:id="c021L01" type="column" n="L01">ナシ。其コレヲ須ツ者ノ如キニ至テハ。コレアルモ必<hi rend="small">ズ</hi></ab>
+<ab xml:id="c021L02" type="column" n="L02">利スルヿナカルベシ。○唯此ニ病者ノ大類ヲ擧グ。即<hi rend="small">チ</hi></ab>
+<ab xml:id="c021L03" type="column" n="L03">恐懼スル者。輕忽ナル者。信任スル者。不信ナル者。順從</ab>
+<ab xml:id="c021L04" type="column" n="L04">スル者。遲疑スル者。多説スル者。狐疑スル者。半醫トイ</ab>
+<ab xml:id="c021L05" type="column" n="L05">フベキ者是ナリ。○其狐疑ト半醫トノ二<hi rend="small">ツ</hi>ハ最<hi rend="small">モ</hi>治ヲ行</ab>
+<ab xml:id="c021L06" type="column" n="L06">ヒ難シ。其故ハ此患者其思フ所ヲ告ゲズ。又良策ヲ受</ab>
+<ab xml:id="c021L07" type="column" n="L07">クルヿヲ好マズ。却テ自<hi rend="small">ミ</hi>其治策ヲ醫ニ商ラムトシ。或</ab>
+<ab xml:id="c021L08" type="column" n="L08">ハ藥方ノ如キモ。亦自<hi rend="small">ミ</hi>增減スルニ至ルヲ以テナリ。○</ab>
+<ab xml:id="c021L09" type="column" n="L09">此ノ如キ患者ニ遇テ汎則トナスベキハ。啻其病ノミ</ab>
+<ab xml:id="c021L10" type="column" n="L10">ナラズ。病因等ノ説ニ至ルマデ。全クコレヲ醫ニ依托</ab>
+<pb n="022" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/21"/>
+<ab xml:id="c022R01" type="column" n="R01">セシメ。更ニコレニ關ルヿナカラシムルニアリ。</ab>
+<ab xml:id="c022R02" type="column" n="R02">藥方ヲ記スルノ一事。又最重ノ務ニシテ。醫ノ常ニコ</ab>
+<ab xml:id="c022R03" type="column" n="R03">レヲ忽ニシ易キ所ナリ。此一事ハ醫診察ヲ畢リテ後。</ab>
+<ab xml:id="c022R04" type="column" n="R04">最終ノ商量ニシテ。又日後醫ノ見解如何。施術如何ト</ab>
+<ab xml:id="c022R05" type="column" n="R05">イフヿノ一證トナルベシ。○若夫輕忽ニシテ誤寫ア</ab>
+<ab xml:id="c022R06" type="column" n="R06">ルトキハ。以テ病者ニ禍ヲ來シ。醫ニ毁ヲ招クヿアリ。○</ab>
+<ab xml:id="c022R07" type="column" n="R07">故ニ此一務ハ。宜ク精神ヲ奮起シ。最大詳密ヲ加ヘテ</ab>
+<ab xml:id="c022R08" type="column" n="R08">行フベキノ事トス。而シテ醫タル者。宜ク不易ノ律ト</ab>
+<ab xml:id="c022R09" type="column" n="R09">ナスベキ者左ノ如シ。凡<hi rend="small">ソ</hi>藥方ハ記シテ後必コレヲ再</ab>
+<ab xml:id="c022R10" type="column" n="R10">讀スベシ<hi rend="small">按ニ彼邦ノ醫診察ヲ畢リテ後方書ヲ作リ｜テコレヲ病家ニ與ヘ以テコレヲ藥鋪ニ致</hi></ab>
+<ab xml:id="c022L01" type="column" n="L01"><hi rend="small">シ其藥ヲ購ハシム｜ルヿヲ常習トス</hi></ab>
+<ab xml:id="c022L02" type="column" n="L02">危險ノ藥ハコレヲ患者ニ授與スベカラズ。或ハ授ク</ab>
+<ab xml:id="c022L03" type="column" n="L03">ルモ。其量生命ノ危害トナラザルヲ以テ限トス。<unclear>壜</unclear>子</ab>
+<ab xml:id="c022L04" type="column" n="L04">ニ阿片四錢或ハ八錢ヲ盛レル者。予嘗<hi rend="small">テ</hi>コレヲ病者ノ</ab>
+<ab xml:id="c022L05" type="column" n="L05">室ニ見タリ。恐ルベキノ甚シキ者ナリ。若<hi rend="small">シ</hi>夫<hi rend="small">レ</hi>不幸ノ事</ab>
+<ab xml:id="c022L06" type="column" n="L06">アラバ。其<hi rend="small">レ</hi>誰カコレヲ為ス者ゾ。豈醫ノ過ニ非ズト謂</ab>
+<ab xml:id="c022L07" type="column" n="L07">ハムヤ。</ab>
+<ab xml:id="c022L08" type="column" n="L08">凡<hi rend="small">ソ</hi>醫タル者祕方ヲ鬻クベカラズ。若<hi rend="small">シ</hi>夫<hi rend="small">レ</hi>患者コレヲ醫</ab>
+<ab xml:id="c022L09" type="column" n="L09">ニ商ルモ。醫コレヲ許スベカラズ。蓋<hi rend="small">シ</hi>醫已ニ其方ヲ知</ab>
+<ab xml:id="c022L10" type="column" n="L10">ラズシテ。如何ゾ其良否ヲ判决スルヿヲ得ベケムヤ。</ab>
+<pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/22"/>
+<ab xml:id="c023R01" type="column" n="R01">若<hi rend="small">シ</hi>夫<hi rend="small">レ</hi>齊ク大目的ニ協ヒ。又害ナキトキハ。貴價ノ藥ヲ舍</ab>
+<ab xml:id="c023R02" type="column" n="R02">テ賤價ノ藥ヲ擇ビ。他邦ノ藥ヲ舍テ國産ノ藥ヲ擇ブ</ab>
+<ab xml:id="c023R03" type="column" n="R03">ベシ。○務メテ病者ノ費ヲ減シ。無益ニコレヲ增スヿ</ab>
+<ab xml:id="c023R04" type="column" n="R04">ナカラシムルハ。又病者ノ苦勞ヲ省キ。即病ヲ輕カラ</ab>
+<ab xml:id="c023R05" type="column" n="R05">シムルノ一事ニシテ。且國ノ出費ヲ減スルハ。其臣タ</ab>
+<ab xml:id="c023R06" type="column" n="R06">ル者ノ職ト謂フベシ。夫ノ貧窮ノ病者ニ向テ此用心</ab>
+<ab xml:id="c023R07" type="column" n="R07">ヲ怠リ。已ニコレニ生命ヲ與ヘテ。而シテ其以テ生ス</ab>
+<ab xml:id="c023R08" type="column" n="R08">ベキ所ノ資ヲ奪フガ如キハ。殘毒惡ムニ堪ヘタルノ</ab>
+<ab xml:id="c023R09" type="column" n="R09">一事ナリ。</ab>
+<ab xml:id="c023R10" type="column" n="R10">此一事ニ於テハ。醫啻ニ好意ヲ用ヰルノミナラズ。温</ab>
+<ab xml:id="c023L01" type="column" n="L01">柔ヲ以テ病者ノ貧ニ注意スルトキハ。又其病者ニ大惠</ab>
+<ab xml:id="c023L02" type="column" n="L02">ヲ施スベシ。但貧民已ニ其貧ヲ明告スル者ハ。是國ノ</ab>
+<ab xml:id="c023L03" type="column" n="L03">公惠ヲ受クベキ者ナルガ故ニ。醫コレニ惠ムニ由<hi rend="small">シ</hi>ナ</ab>
+<ab xml:id="c023L04" type="column" n="L04">シ。但辱貧トイフベキ者アリ。是甚憐ムベキノ倫ナリ。</ab>
+<ab xml:id="c023L05" type="column" n="L05">即其健全ナルノ日ニ在テハ。尚<hi rend="small">ホ</hi>酸辛ニ堪フベクシテ。</ab>
+<ab xml:id="c023L06" type="column" n="L06">而シテ病患ニ遇フテハ。則資ニ乏ク。實ニ貧ナリト雖。</ab>
+<ab xml:id="c023L07" type="column" n="L07">コレヲ明告スルヿヲ欲セザル者是ナリ。○其コレヲ</ab>
+<ab xml:id="c023L08" type="column" n="L08">知ル者ハ。殆<hi rend="small">ド</hi>醫ノミニシテ。而シテ醫又能<hi rend="small">ク</hi>此不幸ヲ救</ab>
+<ab xml:id="c023L09" type="column" n="L09">フヿヲ得ベシ。特ニコレヲ救フテ。而シテ貧士ヲシテ</ab>
+<ab xml:id="c023L10" type="column" n="L10">其救ハルヽヿヲ知ラシメザルヿヲ得ルトキハ。是實ニ</ab>
+<pb n="024" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/23"/>
+<ab xml:id="c024R01" type="column" n="R01">一大惠ナリ。○予此ニ唯一策ヲ擧グ。醫コレニ因テ能<hi rend="small">ク</hi></ab>
+<ab xml:id="c024R02" type="column" n="R02">其費ヲ減スルヿヲ得。又徒施スルニ非ザルヲ以テ。病</ab>
+<ab xml:id="c024R03" type="column" n="R03">者ヲシテ貧民ノ類ニ入ラシメザルヿヲ得ルナリ。其</ab>
+<ab xml:id="c024R04" type="column" n="R04">策ハ則先<hi rend="small">ヅ</hi>藥鋪ノ稍善ヲ好ミ。且貧ナラザル者ニ會約</ab>
+<ab xml:id="c024R05" type="column" n="R05">シ。方記上某ノ記號アル者ニ於テハ。利息ヲ捐テヽ藥</ab>
+<ab xml:id="c024R06" type="column" n="R06">ヲ鬻クベキヿヲ定ムルニ在リ。コレニ因テ能<hi rend="small">ク</hi>病者ノ</ab>
+<ab xml:id="c024R07" type="column" n="R07">費ヲ減スルヿ。三分一若クハ一半ニ至ルベシ。○此策</ab>
+<ab xml:id="c024R08" type="column" n="R08">ヲ行ヘバ以テ艱辛ヲ救ヒ。能<hi rend="small">ク</hi>表聞ヲ完<hi rend="small">ウ</hi>シ。且其衷情ヲ</ab>
+<ab xml:id="c024R09" type="column" n="R09">達スベシ。○夫唯此ノ如キヿヲ得テ始メテコレヲ眞</ab>
+<ab xml:id="c024R10" type="column" n="R10">惠ト謂フベシ。○凡惠ヲ施スハ。其施スノ方ニ關ルヿ</ab>
+<ab xml:id="c024L01" type="column" n="L01">大ナリ。幸ナル哉。醫ノ業ニ於ル能<hi rend="small">ク</hi>然ク惠ヲ施シ。啻ニ</ab>
+<ab xml:id="c024L02" type="column" n="L02">右手ノ為ス所。左手ハコレヲ知ラザルノミナラズ。窮</ab>
+<ab xml:id="c024L03" type="column" n="L03">士貧民ヲシテ其德惠ノ由テ來ル所ヲ知ラズシテ。只</ab>
+<ab xml:id="c024L04" type="column" n="L04">コレヲ天賚ニ歸セシムルヲ得ルヿ。夫<hi rend="small">レ</hi>唯此ノ如クニ</ab>
+<ab xml:id="c024L05" type="column" n="L05">シテ。而シテ其惠ヲ受クル者モ。コレヲ施ス者モ。共ニ</ab>
+<ab xml:id="c024L06" type="column" n="L06">其本旨ヲ達スベシ。</ab>
+<ab xml:id="c024L07" type="label" n="L07">其二對世間之戒</ab>
+<ab xml:id="c024L08" type="column" n="L08">世情ノ<unclear>己</unclear><hi rend="small">レ</hi>ニ關ルノ重キハ。醫ニ於ルヨリ甚シキハナ</ab>
+<ab xml:id="c024L09" type="column" n="L09">シ。蓋<hi rend="small">シ</hi>醫ハ民中ノ一人ニシテ。民聲皆醫ヲ可否セムト</ab>
+<ab xml:id="c024L10" type="column" n="L10">欲ス。故ニ醫宜ク民聲ヲ得ルヿヲ務ムベシ。而シテ其</ab>
+<pb n="025" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/24"/>
+<ab xml:id="c025R01" type="column" n="R01">コレヲ得ベキノ方策ヲ怠ルベカラズ。夫ノ少壯ノ醫</ab>
+<ab xml:id="c025R02" type="column" n="R02">輩世ノ容否ヲ藐視シ。俗慮ノ外ニ超絶スト謂<hi rend="small">オ</hi>ヒテ。以</ab>
+<ab xml:id="c025R03" type="column" n="R03">テ自<hi rend="small">ミ</hi>尊大スルガ如キハ。是虚飾無實ノ尊ナリ。若夫智</ab>
+<ab xml:id="c025R04" type="column" n="R04">者眞正ノ尊大ハ。其目的ヲ達スルヿ最<hi rend="small">モ</hi>完キニアリ。然</ab>
+<ab xml:id="c025R05" type="column" n="R05">レドモ其目的ヲ求ムル者ハ。亦其方策ヲ望マザルヿヲ</ab>
+<ab xml:id="c025R06" type="column" n="R06">得ズ。夫<hi rend="small">レ</hi>醫ノ大目的ハ病ヲ治スルニ在リ。而シテ醫其</ab>
+<ab xml:id="c025R07" type="column" n="R07">術ヲ行フノ機會ヲ得ルヿ愈<hi rend="small">〻</hi>多ケレバ。其目的ヲ達ス</ab>
+<ab xml:id="c025R08" type="column" n="R08">ルヿ亦愈完<hi rend="small">ウ</hi>シテ。以テ世ニ德惠ヲ施スヿヲ得ベシ。然</ab>
+<ab xml:id="c025R09" type="column" n="R09">レドモ其施術ノ機會ヲ得ルノ多カラムヿヲ欲セバ。世</ab>
+<ab xml:id="c025R10" type="column" n="R10">人ノ好意ヲ得ルヲ以テ最要トス。故ニコレヲ得ルヿ</ab>
+<ab xml:id="c025L01" type="column" n="L01">ヲ務メ。又コレヲ失ハザルヿヲ勤ムルハ。又實ニ醫ノ</ab>
+<ab xml:id="c025L02" type="column" n="L02">常ニ守ルベキ所ノ一戒ナリ。</ab>
+<ab xml:id="c025L03" type="column" n="L03">其學術特拔ナルカ。或ハ特異ノ幸福ニ因テ。醫大ニ世</ab>
+<ab xml:id="c025L04" type="column" n="L04">ニ顯レ。齊民コレヲ非議スルモ。尚<hi rend="small">ホ</hi>擇擧セラルヽヿ固</ab>
+<ab xml:id="c025L05" type="column" n="L05">ヨリ無キ所ニ非ズト雖。是希有ノ一事ナリ。通常醫ノ</ab>
+<ab xml:id="c025L06" type="column" n="L06">世ニ顯ルヽハ。漸<hi rend="small">ク</hi>世ノ好評ヲ得。世人ヲシテ竟ニ其最</ab>
+<ab xml:id="c025L07" type="column" n="L07">貴ノ寶ナル生命健康ヲ以テ。コレヲ己<hi rend="small">レ</hi>ニ托スルニ至</ab>
+<ab xml:id="c025L08" type="column" n="L08">ラシムルニ在リ。</ab>
+<ab xml:id="c025L09" type="column" n="L09">其良策ハ則啻ニ其病者ニ信ヲ盡シ。細心ニコレヲ看察</ab>
+<ab xml:id="c025L10" type="column" n="L10">スルノミナラズ。剛毅方正ニシテ節適。素行篤信ニシ</ab>
+<pb n="026" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/25"/>
+<ab xml:id="c026R01" type="column" n="R01">テ沈静ナルヿ。前條説ク所ノ如ク。言語思慮共ニ禮節</ab>
+<ab xml:id="c026R02" type="column" n="R02">アリテ。伶俐端正。且其侶ヲ擇テ交リ。啻ニ實事ニ於<hi rend="small">ケ</hi>ル</ab>
+<ab xml:id="c026R03" type="column" n="R03">ノミナラズ。亦更ニ見聞ニ注意スベシ。○特ニ少壯ノ</ab>
+<ab xml:id="c026R04" type="column" n="R04">醫ハ。宜ク知ルベシ。醫ハ世人ノ共ニ注目スル所ナル</ab>
+<ab xml:id="c026R05" type="column" n="R05">ヿヲ。夫<hi rend="small">レ</hi>各人若<hi rend="small">シ</hi>其病ムニ方テハ。必<hi rend="small">ズ</hi>身ヲ醫ニ托セザル</ab>
+<ab xml:id="c026R06" type="column" n="R06">ヿヲ得ズ。故ニ常時醫ノ能否ヲ詳知セムヿヲ欲スル</ab>
+<ab xml:id="c026R07" type="column" n="R07">ハ。固ヨリ當然ノ事ナリ。故ニ各人醫ヲ可否セムト欲</ab>
+<ab xml:id="c026R08" type="column" n="R08">スルモ亦宜ナリ。</ab>
+<ab xml:id="c026R09" type="column" n="R09">醫ハ齊民ニ遇スル所ノ業ニシテ。世間ニ其朋匹ヲ求</ab>
+<ab xml:id="c026R10" type="column" n="R10">ムベキ者ニアラズ。周通ハ即醫ノ基本ナリ。而シテ意</ab>
+<ab xml:id="c026L01" type="column" n="L01">思偏ナラズ。素行僻ナラザルハ是其大幸ナリ。○故ニ</ab>
+<ab xml:id="c026L02" type="column" n="L02">醫ハ交友ヲ擇ビ。特深ノ誼ヲ締スベカラズ。却テ其業</ab>
+<ab xml:id="c026L03" type="column" n="L03">ノ唯人ノミヲ視テ足レルヿヲ幸トスベシ。</ab>
+<ab xml:id="c026L04" type="column" n="L04">若夫講説著作ヲ以テ。健康ヲ保チ疾患ヲ治スルノ方</ab>
+<ab xml:id="c026L05" type="column" n="L05">ヲ弘メ。謬惑ヲ解キ是正ヲ勸ムルヿヲ勉ムルハ。是須</ab>
+<ab xml:id="c026L06" type="column" n="L06">要ノ一事ナリ。而シテ少年ノ醫世ニ裨益ヲ致シ。且其</ab>
+<ab xml:id="c026L07" type="column" n="L07">名ヲ顯シ。以テ世ノ良聞信任ヲ得ルガ為ニ。實ニコレ</ab>
+<ab xml:id="c026L08" type="column" n="L08">的確ニシテ稱スベキノ道ナリ。○但宜ク細心注意シ</ab>
+<ab xml:id="c026L09" type="column" n="L09">テ此ニ從事スベシ。夫ノ世人久慣ノ惑ヲ解キ。舊習ノ</ab>
+<ab xml:id="c026L10" type="column" n="L10">謬ヲ辨スルガ如キモ。其説苛刻ナルトキハ。徒<hi rend="small">ラ</hi>ニ世ノ嫌</ab>
+<pb n="027" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/26"/>
+<ab xml:id="c027R01" type="column" n="R01">疑ヲ招キテ。其事ヲ改正スルヿナク。空ク惡ミヲ取ル</ab>
+<ab xml:id="c027R02" type="column" n="R02">ヿ多キヲ以テナリ。</ab>
+<ab xml:id="c027R03" type="column" n="R03">凡<hi rend="small">ソ</hi>輕佻ト失口トハ。少壯醫輩ニ在テ最危ノ性ナリ。此</ab>
+<ab xml:id="c027R04" type="column" n="R04">性ハ醫ニ於テ最<hi rend="small">モ</hi>害アリテ。且其職ノ本體ニ戾レル者</ab>
+<ab xml:id="c027R05" type="column" n="R05">ナリ。何トナレバ世人醫ニ向テハ。己ニ其赤裸ヲ露呈</ab>
+<ab xml:id="c027R06" type="column" n="R06">セザルヿヲ得ズ。又他人未曾<hi rend="small">テ</hi>知ラザル所ノ禁忌密事</ab>
+<ab xml:id="c027R07" type="column" n="R07">ト雖。コレヲ醫ニ明<hi rend="small">カ</hi>サヾルヿヲ得ザレバナリ。然レバ</ab>
+<ab xml:id="c027R08" type="column" n="R08">世人多クハ好テ魯鈍ノ醫ニ任托シ。輕佻失口ノ徒ヲ</ab>
+<ab xml:id="c027R09" type="column" n="R09">嫌忌スルナリ。○夫ノ輕佻ノ長舌ヲ以テ。不解ノ仇敵</ab>
+<ab xml:id="c027R10" type="column" n="R10">ヲ招ク者幾許ゾヤ。○凡<hi rend="small">ソ</hi>人實害ヲ惡ムヨリハ毁嘲ヲ</ab>
+<ab xml:id="c027L01" type="column" n="L01">惡ムヿ甚シ。</ab>
+<ab xml:id="c027L02" type="column" n="L02">沈默ハ醫ノ第一必須ノ性ナルベシ。其故ハ醫ノ業タ</ab>
+<ab xml:id="c027L03" type="column" n="L03">ル。最密ノ禁祕ヲ聞キ。最辱ノ懺悔ヲ聞カザルヿヲ得</ab>
+<ab xml:id="c027L04" type="column" n="L04">ザレバナリ。而シテ又コレニ由テ單ニ病者ノ福ノミ</ab>
+<ab xml:id="c027L05" type="column" n="L05">ナラズ。一家ノ福悉<hi rend="small">ク</hi>醫ノ掌握ニ在ルガ故ニ。其信任ヲ</ab>
+<ab xml:id="c027L06" type="column" n="L06">欺負シ。コレヲ他ニ漏泄スルハ。コレ最闇愚ト謂フベ</ab>
+<ab xml:id="c027L07" type="column" n="L07">シ。但<hi rend="small">シ</hi>宜ク實事ヲ謹戒スベキノミナラズ。宜ク更ニ表</ab>
+<ab xml:id="c027L08" type="column" n="L08">見ヲ忌避スベシ。故ニ務メテ他ノ病者ノ事ヲ説カズ。</ab>
+<ab xml:id="c027L09" type="column" n="L09">又其問ヲ受クルトキモ簡短不定ヲ以テコレニ答ヘ。且</ab>
+<ab xml:id="c027L10" type="column" n="L10">其家人ノ話説ニ交ルヿ最稀ナルヲ佳トス。</ab>
+<pb n="028" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/27"/>
+<ab xml:id="c028R01" type="column" n="R01">醫更ニ博徒酒客蕩子ノ名ヲ避クベシ。是等ノ性全ク</ab>
+<ab xml:id="c028R02" type="column" n="R02">其業ニ反戾セルガ故ニ。必世ノ信ヲ失フニ至ルベシ。</ab>
+<ab xml:id="c028R03" type="column" n="R03">奕ハ以テ病者ヲ鄭重スルノ意ヲ奪ヒ。酒ハ醫ノ智ヲ</ab>
+<ab xml:id="c028R04" type="column" n="R04">奪ヒ。嫖ハ其性ノ純ト確トヲ奪フ。是皆醫ノ必須ノ性</ab>
+<ab xml:id="c028R05" type="column" n="R05">ナリ。</ab>
+<ab xml:id="c028R06" type="column" n="R06">故ニ醫ハ娶リテ而シテ善ク家ヲ修ムルヲ以テ利ア</ab>
+<ab xml:id="c028R07" type="column" n="R07">リトス。コレニ因テ啻ニ多ク婦人ノ信ヲ得ベキノミ</ab>
+<ab xml:id="c028R08" type="column" n="R08">ナラズ。更ニ又幾多ノ虚謗ト譴責トヲ塞グベシ。</ab>
+<ab xml:id="c028R09" type="column" n="R09">凡<hi rend="small">ソ</hi>利ヲ好ムノ表見ハ。醫ノ宜ク忌避スベキ所ナリ。此</ab>
+<ab xml:id="c028R10" type="column" n="R10">一事能<hi rend="small">ク</hi>醫ヲシテ卑劣ナラシメ。無媒ノ病者ヲ驚愕セ</ab>
+<ab xml:id="c028L01" type="column" n="L01">シメ。以テ富ヨリモ更ニ貴キノ譽ヲ失フニ至ラシム。</ab>
+<ab xml:id="c028L02" type="label" n="L02">其三對同道之戒</ab>
+<ab xml:id="c028L03" type="column" n="L03">此戒二般アリ。一ハ常時ニ於テコレヲ守ルベク。一ハ</ab>
+<ab xml:id="c028L04" type="column" n="L04">共ニ病者ヲ療スルノ時ニ於テコレヲ守ルベシ。</ab>
+<ab xml:id="c028L05" type="column" n="L05">其常時ノ戒ハ彼此相敬スルヲ以テ第一ノ律トス。若</ab>
+<ab xml:id="c028L06" type="column" n="L06">夫然ルヿ能ハザルモ。必能相忍ブヿヲ要スベシ。夫<hi rend="small">レ</hi>人</ab>
+<ab xml:id="c028L07" type="column" n="L07">ヲ議スルハ最難ノ事ナリ。而シテ醫ヲ議スルヲ極難</ab>
+<ab xml:id="c028L08" type="column" n="L08">トス。然レバ世人醫ノ巧拙ヲ議スル。尚且コレヲ允シ</ab>
+<ab xml:id="c028L09" type="column" n="L09">難シ。醫已ニ其術ノ難キヲ知リ。又コレヲ議スルノ難</ab>
+<ab xml:id="c028L10" type="column" n="L10">キヲ知テ。而シテ其同道ヲ詆謗シ。復<hi rend="small">タ</hi>コレヲ愛惜セズ。</ab>
+<pb n="029" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/28"/>
+<ab xml:id="c029R01" type="column" n="R01">恭敬セズ。更ニ其過失ヲ標擧シ。他ヲ卑シテ而シテ己<hi rend="small">レ</hi></ab>
+<ab xml:id="c029R02" type="column" n="R02">ヲ尊重セシメムト欲スルハ。惡ムベキノ一事ナリ。</ab>
+<ab xml:id="c029R03" type="column" n="R03">蓋<hi rend="small">シ</hi>予深ク自<hi rend="small">ミ</hi>戒ムト雖。予ガ心ニ感スル所。筆未<hi rend="small">ダ</hi>コレヲ</ab>
+<ab xml:id="c029R04" type="column" n="R04">盡スヿ能ハズ。凡同道ヲ卑スル者ハ。即其道ヲ卑スル</ab>
+<ab xml:id="c029R05" type="column" n="R05">ナリ。而シテ又己<hi rend="small">レ</hi>ヲ卑スルナリ。○夫<hi rend="small">レ</hi>世人醫ノ過失ヲ</ab>
+<ab xml:id="c029R06" type="column" n="R06">知ルヿ愈<hi rend="small">〻</hi>多ク。醫ヲ疑フヿ愈<hi rend="small">〻</hi>多ケレバ。又總テ醫術ニ</ab>
+<ab xml:id="c029R07" type="column" n="R07">信ヲ減スルヿ愈<hi rend="small">〻</hi>多カルベシ。而シテ普ク醫ニ信ヲ減</ab>
+<ab xml:id="c029R08" type="column" n="R08">スルヨリ。又各名ノ醫ニ信ヲ減スベシ。故ニ又其他醫</ab>
+<ab xml:id="c029R09" type="column" n="R09">ヲ詆謗スルノ醫ニ於ルモ亦然リ。又且醫ノ良否ヲ論</ab>
+<ab xml:id="c029R10" type="column" n="R10">シ。其過失ヲ摘擧スルハ。固ヨリ世人ノ好ム所ニ非ズ。</ab>
+<ab xml:id="c029L01" type="column" n="L01">醫自<hi rend="small">ミ</hi>コレヲ題起シ。毁譽ノ端ヲ啓クニ非ザレバ。誰カ</ab>
+<ab xml:id="c029L02" type="column" n="L02">此ニ呶呶タラムヤ。故ニ一醫若<hi rend="small">シ</hi>他醫ヲ毁譽シ。コレニ</ab>
+<ab xml:id="c029L03" type="column" n="L03">因テ己<hi rend="small">レ</hi>ヲ貴重ナラシメムト欲スルトキハ。唯其無智短</ab>
+<ab xml:id="c029L04" type="column" n="L04">見ニシテ徒<hi rend="small">ラ</hi>ニ私利ヲ思フノ弊ヲ露スノミ。○又人ノ</ab>
+<ab xml:id="c029L05" type="column" n="L05">短ヲ言ハザルハ聖賢ノ明戒ニシテ。他ノ過ヲ擧グル</ab>
+<ab xml:id="c029L06" type="column" n="L06">ハ一ノ凶德ナリ。故ニ醫若<hi rend="small">シ</hi>他醫ヲ賤辱スルトキハ。思慮</ab>
+<ab xml:id="c029L07" type="column" n="L07">アル者ハ却テ其醫ヲ卑ムベシ。何トナレバ。其辱ヲ受</ab>
+<ab xml:id="c029L08" type="column" n="L08">クルノ醫ハ唯醫タルノ拙ヲ露スノミ。而シテ其コレ</ab>
+<ab xml:id="c029L09" type="column" n="L09">ヲ辱ムルノ醫ハ。人タルノ道ヲ失フヲ以テナリ。嗚呼</ab>
+<ab xml:id="c029L10" type="column" n="L10">其道ヲ失ハムヨリハ。寧<hi rend="small">ロ</hi>其術ニ拙キノ尚<hi rend="small">ホ</hi>勝ルニ如カ</ab>
+<pb n="030" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/29"/>
+<ab xml:id="c030R01" type="column" n="R01">ズト謂ハザラムヤ。○又諺ニ曰ク。人ヲ量ルニ尺ヲ以</ab>
+<ab xml:id="c030R02" type="column" n="R02">テスレバ。人又將ニ其尺ヲ以テ汝ヲ量ラムトスト。凡<hi rend="small">ソ</hi></ab>
+<ab xml:id="c030R03" type="column" n="R03">人ヲ污辱シテ憐マザルトキハ。人ノ汝ニ於ルモ亦將ニ</ab>
+<ab xml:id="c030R04" type="column" n="R04">然ラムトス。是至公ノ定理ナリ。○故ニ言行恭敬ニシ</ab>
+<ab xml:id="c030R05" type="column" n="R05">テ思慮温厚ナルハ。各人ノ美飾ナリ。特ニ少年ノ醫ハ。</ab>
+<ab xml:id="c030R06" type="column" n="R06">コレニ因テ又良友ヲ得。且明誨ヲ聞キ。然ク表行ノミ</ab>
+<ab xml:id="c030R07" type="column" n="R07">ナラズ。更ニ其學術ニ於ルモ。亦大ニ進益スル所アル</ab>
+<ab xml:id="c030R08" type="column" n="R08">ベシ。</ab>
+<ab xml:id="c030R09" type="column" n="R09">又醫術ハ未<hi rend="small">ダ</hi>其完成確實ノ度ニ到ラザルヿ遠シ。故ニ</ab>
+<ab xml:id="c030R10" type="column" n="R10">諸般各異ノ療法ニ於テ。其當否ヲ審决スルヿヲ得ズ。</ab>
+<ab xml:id="c030L01" type="column" n="L01">又此ニ博通不易ノ律書ナク。各人自己ノ見ヲ以テ生</ab>
+<ab xml:id="c030L02" type="column" n="L02">機ヲ講明シ。治法ヲ建立スルヿ。固ヨリ自在ナリ。唯其</ab>
+<ab xml:id="c030L03" type="column" n="L03">智慮ト經驗トニ悖ラザルヲ要スルノミ。又病ヲ療ス</ab>
+<ab xml:id="c030L04" type="column" n="L04">ルニ方テ。諸般各異ノ方ヲ以テ。能<hi rend="small">ク</hi>其目的ヲ達スベク。</ab>
+<ab xml:id="c030L05" type="column" n="L05">一見シテ相反セルノ方法モ。コレヲ病者ニ施ストキハ。</ab>
+<ab xml:id="c030L06" type="column" n="L06">生機ノ抵抗ニ因テ。能<hi rend="small">ク</hi>同一ノ目的ニ協フヿ。是各人ノ</ab>
+<ab xml:id="c030L07" type="column" n="L07">知ル所ナリ。蓋生體ノ良能ハ。吾術ノ如ク狹隘ナル者</ab>
+<ab xml:id="c030L08" type="column" n="L08">ニ非ザルニ因テ然リ。否ザレバ甲ノ藥コレヲ乙ノ藥</ab>
+<ab xml:id="c030L09" type="column" n="L09">ノ後ニ用ヰテ。如何ゾ適應スルヿヲ得テ。而シテ能<hi rend="small">ク</hi>良</ab>
+<ab xml:id="c030L10" type="column" n="L10">驗ヲ奏セムヤ。○要スルニ唯實驗ト。其コレヨリ得ル</ab>
+<pb n="031" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/30"/>
+<ab xml:id="c031R01" type="column" n="R01">所ノ法則ノミ。實ニ施治ノ際。無二ノ眞ニシテ又無二</ab>
+<ab xml:id="c031R02" type="column" n="R02">ノ常ナリ。故ニ醫。生體ノ外物及<hi rend="small">ヒ</hi>藥石ニ感應スル所ノ</ab>
+<ab xml:id="c031R03" type="column" n="R03">恒性ヲ經驗スルヿ。愈<hi rend="small">〻</hi>久ク愈切ニシテ。又外物藥石ノ</ab>
+<ab xml:id="c031R04" type="column" n="R04">力ヲ商量シ。且コレヲ應用スルヿ愈<hi rend="small">〻</hi>熟スレバ。其術ニ</ab>
+<ab xml:id="c031R05" type="column" n="R05">於テ愈<hi rend="small">〻</hi>完シ。○然レバ各人各<hi rend="small">〻</hi>其流アリテ。診察ノ法亦</ab>
+<ab xml:id="c031R06" type="column" n="R06">各<hi rend="small">〻</hi>其自得ノ者アリ。少年ノ醫ハ特ニ其最新最完ノ時</ab>
+<ab xml:id="c031R07" type="column" n="R07">ニ遇ヒ。且其學フ所條理正シキヿヲ得ルヲ以テ幸福</ab>
+<ab xml:id="c031R08" type="column" n="R08">ト為スベシ。但<hi rend="small">シ</hi>他獨<hi rend="small">リ</hi>自<hi rend="small">ミ</hi>眞理ヲ知ルト謂<hi rend="small">オ</hi>フベカラズ。又</ab>
+<ab xml:id="c031R09" type="column" n="R09">宜ク他ノ説ニ敬從シ。特ニ老年經驗ニ熟スルノ醫ヲ</ab>
+<ab xml:id="c031R10" type="column" n="R10">敬スベシ。凡<hi rend="small">ソ</hi>各人自<hi rend="small">ミ</hi>百事ヲ知レリト謂<hi rend="small">オ</hi>フ者ハ。正ニ是</ab>
+<ab xml:id="c031L01" type="column" n="L01">纔ニ學術ノ門ニ入レル者ニシテ。其疑慮ヲ起シ。知ラ</ab>
+<ab xml:id="c031L02" type="column" n="L02">ザルヲ以テ知ラズト為スニ至テ。始メテ進學ノ確徴。</ab>
+<ab xml:id="c031L03" type="column" n="L03">又其無二ノ良策トス。是宜ク少年醫輩ノ常ニ思フベ</ab>
+<ab xml:id="c031L04" type="column" n="L04">キ所ナリ。</ab>
+<ab xml:id="c031L05" type="column" n="L05">少年醫輩ノ老醫ニ於テ宜ク敬重スベキ所ノ事件ハ。</ab>
+<ab xml:id="c031L06" type="column" n="L06">則其經驗ノ煉磨。其觀察ノ習熟。其巧技ノ廣博確實。其</ab>
+<ab xml:id="c031L07" type="column" n="L07">眞正必要ノ幹事ト無實假虚ノ枝末トヲ分別スルノ</ab>
+<ab xml:id="c031L08" type="column" n="L08">見解。其施治ノ巧妙。其汎則ヲ以テ各異ノ病者ニ配合</ab>
+<ab xml:id="c031L09" type="column" n="L09">スルノ術。<hi rend="small">蓋<hi rend="small">シ</hi>術ハ經驗ノ本體ニシテ學テコレヲ｜得ベカラズ唯習熟ニ因テ得ベキノミ</hi>兼子</ab>
+<ab xml:id="c031L10" type="column" n="L10">テ其各異ノ病者各異ノ症狀ヲ細別スルノ術。其藥石</ab>
+<pb n="032" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/31"/>
+<ab xml:id="c032R01" type="column" n="R01">ヲ辨識シ。且其微妙特異ノ性ヲ審察スルノ學。及<hi rend="small">ヒ</hi>其百</ab>
+<ab xml:id="c032R02" type="column" n="R02">事ニ於テ合處應時ヲ察シ。適度ヲ定ムルノ工夫ニア</ab>
+<ab xml:id="c032R03" type="column" n="R03">ルベシ。少年ノ醫宜ク禮ヲ守リ學ヲ好ミ。且聞ヲ愛シ</ab>
+<ab xml:id="c032R04" type="column" n="R04">テ。以テ其信任友愛ヲ得ムヿヲ務メ。又險難ノ場ニ至</ab>
+<ab xml:id="c032R05" type="column" n="R05">テハ。コレニ商議シ。コレト周旋シテ。以テ其學術ヲ進</ab>
+<ab xml:id="c032R06" type="column" n="R06">マシムルヿヲ得ベキノミナラズ。又少年必須ノ扶掖</ab>
+<ab xml:id="c032R07" type="column" n="R07">ヲ得ベキナリ。○但<hi rend="small">シ</hi>老醫ノ少年輩ニ於テ宜ク愛賞ス</ab>
+<ab xml:id="c032R08" type="column" n="R08">ベキ所ノ者ハ。則其所見ノ清新ナル。其造化ト技術ト</ab>
+<ab xml:id="c032R09" type="column" n="R09">ヲ觀察スルヿノ最新ナル。其精力ノ壯盛ナル。其學ヲ</ab>
+<ab xml:id="c032R10" type="column" n="R10">好ムト。其眞ヲ求ムルト。其黽勉勤勞スルト。其善意ノ</ab>
+<ab xml:id="c032L01" type="column" n="L01">勤勉。及<hi rend="small">ヒ</hi>其學術條理アル等ニアルベシ。又宜ク思フベ</ab>
+<ab xml:id="c032L02" type="column" n="L02">シ。他亦應ニ此路ヨリ進ムベカリシヿヲ。而シテ又其</ab>
+<ab xml:id="c032L03" type="column" n="L03">初學ノ難カリシヿ。幾許ナルヲ顧想スベシ。故ニ好意</ab>
+<ab xml:id="c032L04" type="column" n="L04">ヲ以テコレニ遇シ。愛スルヿ慈父ノ如クニシ。其經驗</ab>
+<ab xml:id="c032L05" type="column" n="L05">ノ寶ヲ頒チ與ヘ。而シテ其信從畏憚ナキノ時ニ於テ。</ab>
+<ab xml:id="c032L06" type="column" n="L06">徐ニ其過失ヲ省セシメ。且コレヲ寛宥シ。又コレヲ世</ab>
+<ab xml:id="c032L07" type="column" n="L07">人ニ掩フベシ。特ニ共ニ病ヲ療シ。及<hi rend="small">ヒ</hi>商議ノ時ニ於テ</ab>
+<ab xml:id="c032L08" type="column" n="L08">ハ。細心注意シテ愛護ノ意ヲ加フベシ。何トナレバ。此</ab>
+<ab xml:id="c032L09" type="column" n="L09">ニハ少年輩ノ幸福。實ニ老師ノ一言ニ關ルヿ多キヲ</ab>
+<ab xml:id="c032L10" type="column" n="L10">以テナリ。</ab>
+<pb n="033" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/32"/>
+<ab xml:id="c033R01" type="column" n="R01">又醫術ニ於テハ。毫髮ノ情景能<hi rend="small">ク</hi>其事態ヲ變シ。且輕重</ab>
+<ab xml:id="c033R02" type="column" n="R02">ヲ革メシムルハ。是必定ノ一事ナリ。故ニ他醫ノ治法</ab>
+<ab xml:id="c033R03" type="column" n="R03">可否ヲ審決セムニハ。直<hi rend="small">チ</hi>ニ其症ニ臨ミ。當時諸般ノ情</ab>
+<ab xml:id="c033R04" type="column" n="R04">景ヲ目觀スルニ非ザレバ能ハザル所ナリ。</ab>
+<ab xml:id="c033R05" type="column" n="R05">然レバ醫若<hi rend="small">シ</hi>其同道ヲ論斥スルトキハ。則其智慮ノ足ラ</ab>
+<ab xml:id="c033R06" type="column" n="R06">ザルト。好意ナキトヲ露<hi rend="small">ハ</hi>シ。或ハ更ニ惡意アルヿヲ露<hi rend="small">ハ</hi></ab>
+<ab xml:id="c033R07" type="column" n="R07">スナリ。故ニ世人若<hi rend="small">シ</hi>醫ニ向テ前醫治法ノ當否ヲ問フ</ab>
+<ab xml:id="c033R08" type="column" n="R08">トキニ方テモ。純正ノ醫ハ宜ク説クベシ。醫術ニ於テハ</ab>
+<ab xml:id="c033R09" type="column" n="R09">其現症ヲ詳認スルニ非ザレバ。絶エテ其法ノ當否ヲ</ab>
+<ab xml:id="c033R10" type="column" n="R10">論ズベカラザルヿヲ。若夫然ク逃避スルヿ能ハザル</ab>
+<ab xml:id="c033L01" type="column" n="L01">トキハ。宜ク説テ前醫ノ良ニ歸スベシ。是蓋<hi rend="small">シ</hi>難カラザル</ab>
+<ab xml:id="c033L02" type="column" n="L02">所ナリ。夫<hi rend="small">レ</hi>此ノ如クニシテ醫能<hi rend="small">ク</hi>己<hi rend="small">レ</hi>ヲ敬シ。又其術ヲ敬</ab>
+<ab xml:id="c033L03" type="column" n="L03">スルヿヲ得ベシ。</ab>
+<ab xml:id="c033L04" type="column" n="L04">其第二ノ戒即病者ニ對スル同道ノ戒ニ於テハ。先其</ab>
+<ab xml:id="c033L05" type="column" n="L05">會同商議ノ事情ヲ論ゼザルヿヲ得ズ。</ab>
+<ab xml:id="c033L06" type="column" n="L06">總テ治法ノ商議ハ。其必<hi rend="small">ス</hi>利アリヤ否。疑フベキ所ナリ。</ab>
+<ab xml:id="c033L07" type="column" n="L07">特ニ會同ノ伴侶多キトキハ最然リ。若夫其説皆同キトキ</ab>
+<ab xml:id="c033L08" type="column" n="L08">ハ。幾多ヲ總合スルモ益ナク。又其説實ニ異ナルトキハ。</ab>
+<ab xml:id="c033L09" type="column" n="L09">却テ迷惑ヲ生シ易ク。治法未完ヲナシ易ク。特ニ動<hi rend="small">モス</hi>レ</ab>
+<ab xml:id="c033L10" type="column" n="L10">バ意氣愛憎ノ此ニ混シ易キガ故ニ。コレニ因テ或ハ</ab>
+<pb n="034" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/33"/>
+<ab xml:id="c034R01" type="column" n="R01">病者ト治法トヲ鄭重スルノ意減少シ。且良醫ニ在テ</ab>
+<ab xml:id="c034R02" type="column" n="R02">モ其紛紛ノ多説ニ眩シテ。其意專ナラズ且完カラザ</ab>
+<ab xml:id="c034R03" type="column" n="R03">ルヿヲ致スヿアリ。是最惡ノ一事ナリ。然レドモ亦商議</ab>
+<ab xml:id="c034R04" type="column" n="R04">ヲ要用トシ。或ハ必須トスルノ症アリ。即其病甚<hi rend="small">タ</hi>合併</ab>
+<ab xml:id="c034R05" type="column" n="R05">シ且頑强ニシテ。醫コヽニ疑ヲ生スルカ。或ハ患者迷</ab>
+<ab xml:id="c034R06" type="column" n="R06">ヲ取リテ醫ヲ信ゼザルニ至ルカ。或ハ其治法應否疑</ab>
+<ab xml:id="c034R07" type="column" n="R07">フベク試用危險ナルカ。又ハ醫ノ心ニ鄭重ヲ取リテ。</ab>
+<ab xml:id="c034R08" type="column" n="R08">自<hi rend="small">ミ</hi>信任シ難キ者等ナリ。</ab>
+<ab xml:id="c034R09" type="column" n="R09">但<hi rend="small">シ</hi>商議實ニ病者ノ利トナラムニハ。次ノ如クナルヲ</ab>
+<ab xml:id="c034R10" type="column" n="R10">必要トス。</ab>
+<ab xml:id="c034L01" type="column" n="L01">會同ノ數ハ多カラザルヲ良トス。大抵二人ニシテ足</ab>
+<ab xml:id="c034L02" type="column" n="L02">レリ。多キモ三人ニ過グベカラズ。其醫ハ則固ヨリ仇</ab>
+<ab xml:id="c034L03" type="column" n="L03">敵ト聲鳴スル者ナラザルベシ。又頑强不服ノ徒ナラ</ab>
+<ab xml:id="c034L04" type="column" n="L04">ズ。又一流ニ僻スルノ輩ナラザルベシ。而シテ共ニ皆</ab>
+<ab xml:id="c034L05" type="column" n="L05">經驗ニ熟シテ其業完成シ。且能<hi rend="small">ク</hi>他人ノ説ヲ了解シ。其</ab>
+<ab xml:id="c034L06" type="column" n="L06">意ヲ會得スルノ性アル者ヲ取ルベシ。</ab>
+<ab xml:id="c034L07" type="column" n="L07">其專<hi rend="small">ラ</hi>議スベキ所ノ事ハ。則其病ノ徴候原因性情ニシ</ab>
+<ab xml:id="c034L08" type="column" n="L08">テ。次ニ其治則ヲ建ツルニアリ。但其方法ヲ處スルニ</ab>
+<ab xml:id="c034L09" type="column" n="L09">至テハ。會議者ノ關ルベキ所ニアラズ。必コレヲ本醫</ab>
+<ab xml:id="c034L10" type="column" n="L10">ニ任ズベシ。</ab>
+<pb n="035" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/34"/>
+<ab xml:id="c035R01" type="column" n="R01">凡<hi rend="small">ソ</hi>會議ノ醫常ニ基本トナスベキハ。唯一ニ病者ノ安</ab>
+<ab xml:id="c035R02" type="column" n="R02">全ヲ思ヒテ他事ヲ顧ミズ。自己特異ノ性ト。其學術ト</ab>
+<ab xml:id="c035R03" type="column" n="R03">ヲシテ。共ニ此一目的ニ湊合セシムルニ在リ。凡<hi rend="small">ソ</hi>醫輩</ab>
+<ab xml:id="c035R04" type="column" n="R04">商議スルニ方テ。此大本ヲ遺忘スルヿナキトキハ。復<hi rend="small">タ</hi>爭</ab>
+<ab xml:id="c035R05" type="column" n="R05">論毀譽誤解等ヲ生スルヿナクシテ。商議常ニ能ク病</ab>
+<ab xml:id="c035R06" type="column" n="R06">者ノ利トナルベシ。彼ノ衆醫會議スルモ。只互ニ病者</ab>
+<ab xml:id="c035R07" type="column" n="R07">ノ信ヲ奪ハムヿヲ務メ。曾托ノ醫ニ疑ヲ生セシメ。且</ab>
+<ab xml:id="c035R08" type="column" n="R08">互ニ相容ルヽヿナク。只各其説ヲ主張スルガ如キハ。</ab>
+<ab xml:id="c035R09" type="column" n="R09">コレ此大本ヲ忘ルヽニ因ルナリ。○故ニ其商議ハ。初</ab>
+<ab xml:id="c035R10" type="column" n="R10">メ病者ヲシテ聞カシムルヿナク。議定テ後其能<hi rend="small">ク</hi>解ス</ab>
+<ab xml:id="c035L01" type="column" n="L01">ベキ所ノ事ヲ聞カシムベシ。若夫商議ノ為ニ招カル</ab>
+<ab xml:id="c035L02" type="column" n="L02">ヽ所ノ醫家。從前ノ療法ヲ以テ錯レリト謂<hi rend="small">オ</hi>フモ。コレ</ab>
+<ab xml:id="c035L03" type="column" n="L03">ヲ病者ニ知ラシムルガ如キハ。是極メテ愚昧ニシテ。</ab>
+<ab xml:id="c035L04" type="column" n="L04">又病者ノ為ニ殘毒ナルノ一事ナリ。○其商議スルニ</ab>
+<ab xml:id="c035L05" type="column" n="L05">方テハ。醫各<hi rend="small">〻</hi>恭敬シテ其考按ヲ告ゲ。且コレヲ證明ス</ab>
+<ab xml:id="c035L06" type="column" n="L06">ベシ。而シテ其説互ニ相合セザル所アラバ。各其私ヲ</ab>
+<ab xml:id="c035L07" type="column" n="L07">捨テ扞格ヲ舍キ。務メテ己<hi rend="small">レ</hi>ノ説ヲ明辨シ。且他ノ論ヲ</ab>
+<ab xml:id="c035L08" type="column" n="L08">翫味シ。或ハコレニ順從シ。或ハ從フヿ能ハザルトキハ。</ab>
+<ab xml:id="c035L09" type="column" n="L09">コレヲ論シテ能<hi rend="small">ク</hi>他ヲシテ己<hi rend="small">レ</hi>ノ論ニ從ハシムベシ。○</ab>
+<ab xml:id="c035L10" type="column" n="L10">蓋<hi rend="small">シ</hi>其爭議ヲ起スノ因。唯其見解ノ異ナルト。語言ノ別</ab>
+<pb n="036" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/35"/>
+<ab xml:id="c036R01" type="column" n="R01">ナルトニ在ルヿ多シ。特ニ當今ハ最<hi rend="small">モ</hi>此誤多シ。唯宜ク</ab>
+<ab xml:id="c036R02" type="column" n="R02">其説ヲ以テ他醫ノ言ニ譯スベシ。乃其異議ヲ消スル</ab>
+<ab xml:id="c036R03" type="column" n="R03">ニ足ル。○若夫彼<hi rend="small">レ</hi>ニ特愛ノ藥アリテ。且病者ノ害ニ至</ab>
+<ab xml:id="c036R04" type="column" n="R04">ラザル者ハ。宜クコレヲ許從スベシ。以テ其私説ヲ主</ab>
+<ab xml:id="c036R05" type="column" n="R05">張スルノ癖ナキヿヲ明スニ足ルベク。又其大頭目ニ</ab>
+<ab xml:id="c036R06" type="column" n="R06">於テ彼<hi rend="small">レ</hi>ノ己<hi rend="small">レ</hi>ニ從フヿヲ冀フベシ。○然レドモ若<hi rend="small">シ</hi>其考按</ab>
+<ab xml:id="c036R07" type="column" n="R07">或ハ治法。終ニ相合同スベカラザルトキハ。唯コレヲ病</ab>
+<ab xml:id="c036R08" type="column" n="R08">者ノ擇ニ任スルノ外ニ他途ナシ。宜ク病者ニ問ヒテ。</ab>
+<ab xml:id="c036R09" type="column" n="R09">其最信任セル醫ノ治法ニ從ハシムベシ。</ab>
+<ab xml:id="c036R10" type="column" n="R10">又病者其依托ノ醫ヲ舍テ<unclear>竊</unclear>ニ他醫ニ商ル者アリ。錯</ab>
+<ab xml:id="c036L01" type="column" n="L01">レリト謂フベシ。而シテ其醫此時ニ於テ病者ト商議</ab>
+<ab xml:id="c036L02" type="column" n="L02">シ。且其<hi rend="small">レ</hi>ヲシテ前醫ニ疑ヲ起サシメ。以テ己<hi rend="small">レ</hi>ノ術ヲ售</ab>
+<ab xml:id="c036L03" type="column" n="L03">ラムト欲スル者アリ。最惡ムベシ。○純正ノ醫ハ蓋<hi rend="small">シ</hi>此</ab>
+<ab xml:id="c036L04" type="column" n="L04">ノ如キヿヲ得ズ。若夫病者<unclear>竊</unclear>ニ醫ニ商ルニ方テハ。宜</ab>
+<ab xml:id="c036L05" type="column" n="L05">ク先<hi rend="small">ツ</hi>病者ノ請<hi rend="small">ヒ</hi>已ニ違ヘルヿヲ知ラシメ。且直ニ依托</ab>
+<ab xml:id="c036L06" type="column" n="L06">ノ醫ニ問ヒテ其療法ノ説ヲ聞クニ非ザレバ。終ニ其</ab>
+<ab xml:id="c036L07" type="column" n="L07">當否ヲ論ズベカラザルヿヲ明スベシ。但<hi rend="small">シ</hi>醫ノ宜ク禁</ab>
+<ab xml:id="c036L08" type="column" n="L08">戒スベキ所ノ一事アリ。即只其病論治法ヲ以テ患者</ab>
+<ab xml:id="c036L09" type="column" n="L09">ニ告グルニ在リ。是關係スル所ナキニ似テ而シテ否</ab>
+<ab xml:id="c036L10" type="column" n="L10">ズ。醫ノ心固ヨリ惡意アルニ非ズト雖。コレニ因テ能<hi rend="small">ク</hi></ab>
+<pb n="037" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/36"/>
+<ab xml:id="c037R01" type="column" n="R01">病者ノ心ニ迷惑疑貳ヲ起シ。依托ノ醫ニ困難不快ヲ</ab>
+<ab xml:id="c037R02" type="column" n="R02">致スベシ。然レドモ醫實ニ病者ノ誤治ヲ受クルヲ知ル</ab>
+<ab xml:id="c037R03" type="column" n="R03">トキハ。彼ノ醫術ノ最大目的ナル病者ノ救濟アリ。何ゾ</ab>
+<ab xml:id="c037R04" type="column" n="R04">同道ヲ愛惜スルニ暇アラムヤ。乃宜ク其大目的ニ從</ab>
+<ab xml:id="c037R05" type="column" n="R05">事スベシ。而シテ病者ノ生命危險ナルニ於テハ。遲疑</ab>
+<ab xml:id="c037R06" type="column" n="R06">スルヿナク直<hi rend="small">チ</hi>ニ其宜ク行フベキ所ヲ行フベシ。前醫</ab>
+<ab xml:id="c037R07" type="column" n="R07">若<hi rend="small">シ</hi>思慮正平ナルトキハ。如何ゾ敢テコレヲ惡マムヤ。○</ab>
+<ab xml:id="c037R08" type="column" n="R08">若夫其症危險ナラザル者ハ。宜ク前醫ヲ招キテ商議</ab>
+<ab xml:id="c037R09" type="column" n="R09">ヲ行フベシ。又病者他ノ事故ヲ以テ商議ヲ欲セザル</ab>
+<ab xml:id="c037R10" type="column" n="R10">トキハ。醫宜ク病者ニ告グルヿナク。<unclear>竊</unclear>ニ書ヲ前醫ニ贈</ab>
+<ab xml:id="c037L01" type="column" n="L01">リテ。更ニ勝レルノ治法ヲ告グベシ。コレニ因テ醫病</ab>
+<ab xml:id="c037L02" type="column" n="L02">者ニ對シ。且同道ニ對スルノ職ヲ併セ全シ。此ヲ害ス</ab>
+<ab xml:id="c037L03" type="column" n="L03">ルヿナクシテ。而シテ又能彼ヲ救フベシ。○又病者既</ab>
+<ab xml:id="c037L04" type="column" n="L04">ニ前醫ヲ信ゼズ。改メテ特ニ他醫ニ托セムヿヲ決ス</ab>
+<ab xml:id="c037L05" type="column" n="L05">ルニ方テハ。醫復コレヲ辭スベカラズ。前醫亦コレヲ</ab>
+<ab xml:id="c037L06" type="column" n="L06">惡ムベカラズ。凡<hi rend="small">ソ</hi>人ノ信任ハ自恣ニシテ。感戴スベキ</ab>
+<ab xml:id="c037L07" type="column" n="L07">者ナルガ故ナリ。但此時ニ於テハ宜ク敬愛ノ意ヲ失</ab>
+<ab xml:id="c037L08" type="column" n="L08">フヿナク君子當行ノ事ヲ行フベシ。</ab>
+<ab xml:id="c037L09" type="column" n="L09">若夫病者一醫ヨリ他醫ニ轉ズルトキハ。常ニ其轉スル</ab>
+<ab xml:id="c037L10" type="column" n="L10">ノ故ヲ告グルガ為ニ。從前ノ惡候ヲ枚舉スベシ。而シ</ab>
+<pb n="038" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/37"/>
+<ab xml:id="c038R01" type="column" n="R01">テ醫或ハコレヲ從前治法ノ不良ニ因ルト説ク者ア</ab>
+<ab xml:id="c038R02" type="column" n="R02">リ。是哀ムベキノ一事ナリ。純正ノ醫ハ蓋<hi rend="small">シ</hi>然ラズ。是等</ab>
+<ab xml:id="c038R03" type="column" n="R03">ノ事。啻ニ同道ニ對シテ不敬ナルノミナラズ。又病者</ab>
+<ab xml:id="c038R04" type="column" n="R04">ノ為ニ殘忍ナルヿヲ知ル。其故ハ病者若其實ニ然ル</ab>
+<ab xml:id="c038R05" type="column" n="R05">ヿヲ聞カバ。啻其徒ニ時ヲ失ヒ。勞ヲ致スヿヲ悔ルノ</ab>
+<ab xml:id="c038R06" type="column" n="R06">ミナラズ。又其病ヲシテ更ニ險惡難治ニ進マシメシ</ab>
+<ab xml:id="c038R07" type="column" n="R07">ヿヲ悲ムベキヲ以テナリ。然レバ有心ノ人ニシテ。而</ab>
+<ab xml:id="c038R08" type="column" n="R08">シテ如何ゾ是等ノ事ヲ病者ニ告ゲ。以テ其餘年ヲ苦</ab>
+<ab xml:id="c038R09" type="column" n="R09">惱セシムルヿヲ得ムヤ。故ニ此ノ如キトキニ至テハ。其</ab>
+<ab xml:id="c038R10" type="column" n="R10">同道ニ對スルノ職ヲ舍クモ。尚<hi rend="small">ホ</hi>病者ニ對スルノ職ヲ</ab>
+<ab xml:id="c038L01" type="column" n="L01">以テ前醫ノ治法ヲ可允シ。病者ノコレヲ疑フ者ハ。務</ab>
+<ab xml:id="c038L02" type="column" n="L02">メテコレヲ辨解シ。治ノ中ラザルヲ以テ他ノ事故ニ</ab>
+<ab xml:id="c038L03" type="column" n="L03">歸セシムベシ。</ab>
+<ab xml:id="c038L04" type="label" n="L04">醫戒終</ab>
+<pb n="039" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/38"/>
+<ab xml:id="c039L01" type="imprint" n="L01">嘉永二年己酉五月發兌</ab>
+<ab xml:id="c039L02" type="imprint" n="L02">天眞樓藏板</ab>
+<ab xml:id="c039L03" type="imprint" n="L03">發行書林</ab>
+<ab xml:id="c039L04" type="imprint" n="L04"><hi rend="small">大坂心齋橋通安堂寺町</hi>秋田屋太右衛門</ab>
+<ab xml:id="c039L05" type="imprint" n="L05"><hi rend="small">大坂心齋橋通博勞町</hi>河内屋茂兵衛</ab>
+<ab xml:id="c039L06" type="imprint" n="L06"><hi rend="small">江戶本町三丁目</hi>和泉屋善兵衛</ab>
+<ab xml:id="c039L07" type="imprint" n="L07"><hi rend="small">江戶日本橋通一町目</hi>須原屋茂兵衛</ab>
+<ab xml:id="c039L08" type="imprint" n="L08"><hi rend="small">江戶淺草茅町二丁目</hi>須原屋伊　八</ab>
+<pb n="040" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/39"/>
+<ab xml:id="c040L01" type="imprint" n="L01">嘉永二年己酉五月發兌</ab>
+<ab xml:id="c040L02" type="imprint" n="L02">天眞樓藏板</ab>
+<ab xml:id="c040L03" type="imprint" n="L03">發行書林</ab>
+<ab xml:id="c040L04" type="imprint" n="L04"><hi rend="small">大坂心齋橋通安堂寺町</hi>秋田屋太右衛門</ab>
+<ab xml:id="c040L05" type="imprint" n="L05"><hi rend="small">大坂心齋橋通博勞町</hi>河内屋茂兵衛</ab>
+<ab xml:id="c040L06" type="imprint" n="L06"><hi rend="small">江戶本町三丁目</hi>和泉屋<unclear>善</unclear><gap reason="illegible"/></ab>
+<ab xml:id="c040L07" type="imprint" n="L07"><hi rend="small">江戶日本橋通一町目</hi>須原屋<unclear>茂</unclear><gap reason="illegible"/></ab>
+<ab xml:id="c040L08" type="imprint" n="L08"><hi rend="small">江戶淺草茅町二丁目</hi>須原屋<unclear>伊</unclear><gap reason="illegible"/></ab>
+<pb n="041" facs="https://kokusho.nijl.ac.jp/biblio/300055536/canvas/40"/></div></body></text></TEI>

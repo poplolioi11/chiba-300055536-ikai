@@ -1,0 +1,31 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.25683481",
+  "base_archive_sha256": "0ce3cf7ab4cf300f57966a60f311efc1b35d4fb452975e0e154a811a12650887",
+  "concept_doi": "10.5281/zenodo.25683420",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted non-blind AI image review of listed positions. No human or expert verification.",
+  "position_convention": "Zero-based Unicode codepoint spans in the complete marked JSON unit. End excluded. Bounding boxes are approximate [left,top,right,bottom] on the cited image at the indicated resolution.",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 31,
+      "unit": "031L02",
+      "start": 22,
+      "end": 23,
+      "before": "徵",
+      "after": "徴",
+      "decision": "採用",
+      "reason": "「確」下圈點前，彳與攵間山下可見三橫一豎，依此處原字形錄「徴」。未統改全書其他同音或同義字。",
+      "source_image_sha256": "437246e58e7bad15281b9a1d7b5d8dcf629e547810dce519805cd166be02b192",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055536/v4/CBUL/CBUL-11146/CBUL-11146-00030.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        1938,
+        2867,
+        2112,
+        2980
+      ]
+    }
+  ]
+}
